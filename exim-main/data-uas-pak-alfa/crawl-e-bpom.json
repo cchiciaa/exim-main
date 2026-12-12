@@ -1,0 +1,148 @@
+{
+ "https://e-bpom.pom.go.id/tpl/content/faq.php": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\FREQUENTLY ASKED QUESTION [e90e5bcc].txt",
+  "saved_at": "2026-09-30T11:02:45"
+ },
+ "https://e-bpom.pom.go.id/tpl/content/download.php": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\DOWNLOAD [2757d098].txt",
+  "saved_at": "2026-09-30T11:02:46",
+  "attachments": [
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/maklumatpelayanan-otsk.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/faster.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Standar_Pelayanan_Waskos_2026.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/maklumat_wasotsk.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/standar_yanblik_wasotsk_2025.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/KMK_50.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Kosmetik.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/form_pengajuan_ski_otsk.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/form_pengajuan_sas_otsk.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/FAQ_Penerbitan_SKI_SKE_SAS_Kosmetik.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/SE_Pengajuan_SKI_Bahan Kosmetika.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Digital_Signature.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Edaran_TTE_Bahasa_Indonesia.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Sosialisasi_NIB.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Surat_Format_SKI_SKE.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Form_Surat_Pernyataan_Penggunaan_Bahan_Kimia.pdf"
+   ],
+   [
+    "Download disini",
+    "https://e-bpom.pom.go.id/etc/doc/Pengumuman.pdf"
+   ]
+  ]
+ },
+ "https://e-bpom.pom.go.id/etc/doc/maklumatpelayanan-otsk.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\maklumatpelayanan-otsk [a2091845].pdf",
+  "saved_at": "2026-09-30T11:02:47"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/faster.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\faster [4d31a889].pdf",
+  "saved_at": "2026-09-30T11:02:48"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Standar_Pelayanan_Waskos_2026.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Standar_Pelayanan_Waskos_2026 [48710056].pdf",
+  "saved_at": "2026-09-30T11:02:50"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/maklumat_wasotsk.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\maklumat_wasotsk [598c7993].pdf",
+  "saved_at": "2026-09-30T11:02:50"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/standar_yanblik_wasotsk_2025.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\standar_yanblik_wasotsk_2025 [8df3d1bc].pdf",
+  "saved_at": "2026-09-30T11:02:52"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/KMK_50.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\KMK_50 [b42f1473].pdf",
+  "saved_at": "2026-09-30T11:02:53"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Kosmetik.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Kosmetik [bf763805].pdf",
+  "saved_at": "2026-09-30T11:02:53"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/form_pengajuan_ski_otsk.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\form_pengajuan_ski_otsk [7360b294].pdf",
+  "saved_at": "2026-09-30T11:02:54"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/form_pengajuan_sas_otsk.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\form_pengajuan_sas_otsk [2a98a6d4].pdf",
+  "saved_at": "2026-09-30T11:02:55"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/FAQ_Penerbitan_SKI_SKE_SAS_Kosmetik.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\FAQ_Penerbitan_SKI_SKE_SAS_Kosmetik [19cfe973].pdf",
+  "saved_at": "2026-09-30T11:03:01"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/SE_Pengajuan_SKI_Bahan Kosmetika.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\SE_Pengajuan_SKI_Bahan Kosmetika [7b949903].pdf",
+  "saved_at": "2026-09-30T11:03:02"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Digital_Signature.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Digital_Signature [30d1e7dc].pdf",
+  "saved_at": "2026-09-30T11:03:02"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Edaran_TTE_Bahasa_Indonesia.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Edaran_TTE_Bahasa_Indonesia [6b746969].pdf",
+  "saved_at": "2026-09-30T11:03:03"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Sosialisasi_NIB.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Sosialisasi_NIB [6b244daf].pdf",
+  "saved_at": "2026-09-30T11:03:05"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Surat_Format_SKI_SKE.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Surat_Format_SKI_SKE [5916944d].pdf",
+  "saved_at": "2026-09-30T11:03:05"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Form_Surat_Pernyataan_Penggunaan_Bahan_Kimia.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Form_Surat_Pernyataan_Penggunaan_Bahan_Kimia [36b481d0].pdf",
+  "saved_at": "2026-09-30T11:03:06"
+ },
+ "https://e-bpom.pom.go.id/etc/doc/Pengumuman.pdf": {
+  "file": "Indonesia\\BPOM\\e-BPOM\\Lampiran\\Pengumuman [594787c5].pdf",
+  "saved_at": "2026-09-30T11:03:08"
+ }
+}

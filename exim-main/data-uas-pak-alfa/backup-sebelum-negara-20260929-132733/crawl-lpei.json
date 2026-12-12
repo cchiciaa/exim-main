@@ -1,0 +1,920 @@
+{
+ "https://www.indonesiaeximbank.go.id/faq": {
+  "file": "LPEI\\Produk dan Jasa\\FAQ [a8da7d02].txt",
+  "saved_at": "2026-09-29T12:25:30"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/pembiayaan-modal-kerja-ekspor-pmke": {
+  "file": "LPEI\\Produk dan Jasa\\Pembiayaan Modal Kerja Ekspor (PMKE) [560f40d4].txt",
+  "saved_at": "2026-09-29T12:25:31"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/penjaminan-proyek": {
+  "file": "LPEI\\Produk dan Jasa\\Penjaminan Proyek [de336d57].txt",
+  "saved_at": "2026-09-29T12:25:32"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/asuransi-pengangkutan": {
+  "file": "LPEI\\Produk dan Jasa\\Asuransi Pengangkutan [de1b529d].txt",
+  "saved_at": "2026-09-29T12:25:33"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/program-desa-devisa": {
+  "file": "LPEI\\Produk dan Jasa\\Program Desa Devisa [c7428bdd].txt",
+  "saved_at": "2026-09-29T12:25:34"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/proyek-pke": {
+  "file": "LPEI\\Produk dan Jasa\\Proyek PKE [fbaf6b66].txt",
+  "saved_at": "2026-09-29T12:25:35"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/pembiayaan-investasi-ekspor-pie": {
+  "file": "LPEI\\Produk dan Jasa\\Pembiayaan Investasi Ekspor (PIE) [0e2d6186].txt",
+  "saved_at": "2026-09-29T12:25:37"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/buyers-credit": {
+  "file": "LPEI\\Produk dan Jasa\\Buyers Credit [1ea788b0].txt",
+  "saved_at": "2026-09-29T12:25:38"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/pembiayaan-trade-finance": {
+  "file": "LPEI\\Produk dan Jasa\\Pembiayaan Trade Finance [7f85fe88].txt",
+  "saved_at": "2026-09-29T12:25:39"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/pembiayaan-plasma": {
+  "file": "LPEI\\Produk dan Jasa\\Pembiayaan Plasma [ddc859d4].txt",
+  "saved_at": "2026-09-29T12:25:40"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/supply-chain-financing": {
+  "file": "LPEI\\Produk dan Jasa\\Supply Chain Financing [475236f3].txt",
+  "saved_at": "2026-09-29T12:25:40"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/penjaminan-kredit-pembiayaan": {
+  "file": "LPEI\\Produk dan Jasa\\Penjaminan Kredit - Pembiayaan [7b64e988].txt",
+  "saved_at": "2026-09-29T12:25:41"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/penjaminan-kepabeanan": {
+  "file": "LPEI\\Produk dan Jasa\\Penjaminan Kepabeanan [174503ca].txt",
+  "saved_at": "2026-09-29T12:25:42"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/asuransi-proteksi-piutang-dagang": {
+  "file": "LPEI\\Produk dan Jasa\\Asuransi Proteksi Piutang Dagang [94d5698c].txt",
+  "saved_at": "2026-09-29T12:25:44"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/asuransi-investasi-luar-negeri": {
+  "file": "LPEI\\Produk dan Jasa\\Asuransi Investasi Luar Negeri [841914ff].txt",
+  "saved_at": "2026-09-29T12:25:45"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/program-khusus-rintisan-eksportir-baru-cpne": {
+  "file": "LPEI\\Produk dan Jasa\\Program Khusus Rintisan Eksportir Baru (CPNE) [9cc62c18].txt",
+  "saved_at": "2026-09-29T12:25:46"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/marketing-handholding": {
+  "file": "LPEI\\Produk dan Jasa\\Marketing Handholding [7586f34a].txt",
+  "saved_at": "2026-09-29T12:25:46"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/rumah-ekspor": {
+  "file": "LPEI\\Produk dan Jasa\\Rumah Ekspor [715f744b].txt",
+  "saved_at": "2026-09-29T12:25:48"
+ },
+ "https://www.indonesiaeximbank.go.id/product-services/program-kemitraan": {
+  "file": "LPEI\\Produk dan Jasa\\Program Kemitraan [c0479f11].txt",
+  "saved_at": "2026-09-29T12:25:49"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-ajak-generasi-muda-indonesia-jadi-eksportir": {
+  "file": "LPEI\\Informasi Publik\\LPEI Ajak Generasi Muda Indonesia Jadi Eksportir [733273b1].txt",
+  "saved_at": "2026-09-29T12:25:51"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-synergizes-with-west-java-disperindag-supports-increasing-exports-and-empowering-msmes": {
+  "file": "LPEI\\Informasi Publik\\LPEI Sinergi dengan Disperindag Jawa Barat Dukung Peningkatan Ekspor dan Pemberdayaan UMKM [e83c0acf].txt",
+  "saved_at": "2026-09-29T12:25:52"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/improving-the-competitiveness-of-indonesian-exporters-lpei-pt-bank-ibk-indonesia-tbk-establish-export-guarantee-and-insurance-cooperation": {
+  "file": "LPEI\\Informasi Publik\\Tingkatkan Daya Saing Eksportir Indonesia, LPEI & PT Bank IBK Indonesia Tbk Jalin Kerjasama Penjaminan dan Asu [ab7e1456].txt",
+  "saved_at": "2026-09-29T12:25:53"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/perkuat-kerja-sama-bidang-investasi-dan-keuangan-lpei-tanda-tangani-nota-kesepahaman-dengan-mexim": {
+  "file": "LPEI\\Informasi Publik\\Perkuat Kerja Sama Bidang Investasi dan Keuangan, LPEI Tanda Tangani Nota Kesepahaman dengan MEXIM [084f4156].txt",
+  "saved_at": "2026-09-29T12:25:54"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/siaran-pers-bersama-pendampingan-potensi-desa-devisa-klaster-kopi-sinergi-untuk-masyarakat-kabupaten-bener-meriah": {
+  "file": "LPEI\\Informasi Publik\\(Siaran Pers Bersama) Pendampingan Potensi Desa Devisa Klaster Kopi, Sinergi Untuk Masyarakat Kabupaten Bener  [d772f141].txt",
+  "saved_at": "2026-09-29T12:25:55"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pahitnya-kopi-yang-jadi-pemanis-hidup-petani": {
+  "file": "LPEI\\Informasi Publik\\Pahitnya Kopi yang Jadi Pemanis Hidup Petani [d358670a].txt",
+  "saved_at": "2026-09-29T12:25:56"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-bangkitkan-karya-indonesia-di-etalase-boneka-dunia": {
+  "file": "LPEI\\Informasi Publik\\LPEI Bangkitkan Karya Indonesia di Etalase Boneka Dunia [3c83d8d2].txt",
+  "saved_at": "2026-09-29T12:25:57"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dan-bank-bjb-buktikan-komitmen-dorong-ekspor-nasional-melalui-skema-penjaminan-kredit-ekspor": {
+  "file": "LPEI\\Informasi Publik\\LPEI dan Bank bjb Buktikan Komitmen Dorong Ekspor Nasional melalui Skema Penjaminan Kredit Ekspor [74cf2d95].txt",
+  "saved_at": "2026-09-29T12:25:58"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-eksportir-di-sektor-jasa-masuk-pasar-non-tradisional": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong Eksportir di Sektor Jasa Masuk Pasar Non Tradisional [6aaf2a5f].txt",
+  "saved_at": "2026-09-29T12:25:59"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-umkm-mendunia-lewat-program-jasa-konsultasi": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong UMKM Mendunia Lewat Program Jasa Konsultasi [5265d898].txt",
+  "saved_at": "2026-09-29T12:26:00"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/berdayakan-ribuan-perempuan-di-desa-devisa-lpei-turut-dorong-kesetaraan-dan-inklusivitas-di-sektor-ekonomi": {
+  "file": "LPEI\\Informasi Publik\\Berdayakan Ribuan Perempuan di Desa Devisa, LPEI Turut Dorong Kesetaraan dan Inklusivitas di Sektor Ekonomi [abf59917].txt",
+  "saved_at": "2026-09-29T12:26:01"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/bukan-sekedar-mimpi-kesempatan-produk-kamu-dipakai-artis-korea-selatan-makin-tinggi": {
+  "file": "LPEI\\Informasi Publik\\Bukan Sekedar Mimpi! Kesempatan Produk Kamu Dipakai Artis Korea Selatan Makin Tinggi [6ade9a0a].txt",
+  "saved_at": "2026-09-29T12:26:02"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/hadapi-risiko-gagal-bayar-eksportir-wajib-tahu-cara-mencegahnya": {
+  "file": "LPEI\\Informasi Publik\\Hadapi Risiko Gagal Bayar, Eksportir Wajib Tahu Cara Mencegahnya! [df059c4e].txt",
+  "saved_at": "2026-09-29T12:26:03"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/maksimalkan-potensi-ekspor-udang-vaname-lpei-resmikan-desa-devisa-klaster-udang-jembrana": {
+  "file": "LPEI\\Informasi Publik\\Maksimalkan Potensi Ekspor Udang Vaname, LPEI Resmikan Desa Devisa Klaster Udang Jembrana [a78c8e5d].txt",
+  "saved_at": "2026-09-29T12:26:04"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/petani-kopi-indonesia-buktikan-diri-sebagai-pelaku-ekspor-berkelanjutan": {
+  "file": "LPEI\\Informasi Publik\\Petani Kopi Indonesia Buktikan Diri sebagai Pelaku Ekspor Berkelanjutan [bc70a944].txt",
+  "saved_at": "2026-09-29T12:26:05"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kolaborasi-lpei-dan-atdag-canberra-dorong-ekspor-produk-umkm-lokal-ke-pasar-australia": {
+  "file": "LPEI\\Informasi Publik\\Kolaborasi LPEI dan Atdag Canberra Dorong Ekspor Produk UMKM Lokal ke Pasar Australia [70cbfb0f].txt",
+  "saved_at": "2026-09-29T12:26:06"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dukung-penerapan-esg-lpei-berkomitmen-menjadi-agen-transformasi-dalam-ekosistem-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Dukung Penerapan ESG, LPEI Berkomitmen Menjadi Agen Transformasi dalam Ekosistem Ekspor Nasional [f7e85519].txt",
+  "saved_at": "2026-09-29T12:26:07"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/transformasi-desa-wedani-ibu-rumah-tangga-ciptakan-tenun-penghasil-devisa": {
+  "file": "LPEI\\Informasi Publik\\Transformasi Desa Wedani, Ibu Rumah Tangga Ciptakan Tenun Penghasil Devisa [985b4082].txt",
+  "saved_at": "2026-09-29T12:26:08"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dorong-pertumbuhan-ekspor-lpei-perkuat-ekosistem-pembiayaan-syariah": {
+  "file": "LPEI\\Informasi Publik\\Dorong Pertumbuhan Ekspor, LPEI Perkuat Ekosistem Pembiayaan Syariah [3bdd5045].txt",
+  "saved_at": "2026-09-29T12:26:09"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dorong-ekspor-ukm-program-penugasan-khusus-ekspor-pke-surakarta-lpei-tembus-rp495-miliar": {
+  "file": "LPEI\\Informasi Publik\\Dorong Ekspor UKM, Program Penugasan Khusus Ekspor (PKE) Surakarta LPEI Tembus Rp495 Miliar [e946f5dd].txt",
+  "saved_at": "2026-09-29T12:26:10"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/program-desa-devisa-dukung-potensi-ekspor-jahe-gajah-asal-pacitan": {
+  "file": "LPEI\\Informasi Publik\\Program Desa Devisa Dukung Potensi Ekspor Jahe Gajah Asal Pacitan [5cc76ba3].txt",
+  "saved_at": "2026-09-29T12:26:11"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pt-sarana-multi-infrastruktur-persero-dan-lembaga-pembiayaan-ekspor-indonesia-jalin-kerja-sama-terbitkan-bank-garansi": {
+  "file": "LPEI\\Informasi Publik\\PT Sarana Multi Infrastruktur (Persero) dan Lembaga Pembiayaan Ekspor Indonesia Jalin Kerja Sama Terbitkan Ban [14213d7a].txt",
+  "saved_at": "2026-09-29T12:26:12"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dukung-penerapan-esg-lpei-berkomitmen-menjadi-agen-transformasi-dalam-ekosistem-ekspor-nasional-1": {
+  "file": "LPEI\\Informasi Publik\\Dukung Penerapan ESG, LPEI Berkomitmen Menjadi Agen Transformasi dalam Ekosistem Ekspor Nasional [28110d40].txt",
+  "saved_at": "2026-09-29T12:26:13"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/bangga-indonesia-bisa-ekspor-pesawat-terbang-ke-filipina": {
+  "file": "LPEI\\Informasi Publik\\Bangga, Indonesia Bisa Ekspor Pesawat Terbang ke Filipina [53ebd053].txt",
+  "saved_at": "2026-09-29T12:26:14"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/ekspor-vanili-indonesia-potensi-tumbuhan-si-emas-hitam-yang-menjanjikan": {
+  "file": "LPEI\\Informasi Publik\\Ekspor Vanili Indonesia, Potensi Tumbuhan -Si Emas Hitam- yang Menjanjikan [f1f7ae59].txt",
+  "saved_at": "2026-09-29T12:26:15"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/perjalanan-mama-sariat-tole-seniman-kain-tenun-ikat-alor-berkualitas-ekspor": {
+  "file": "LPEI\\Informasi Publik\\Perjalanan Mama Sariat Tole, Seniman Kain Tenun Ikat Alor Berkualitas Ekspor [952cec93].txt",
+  "saved_at": "2026-09-29T12:26:16"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/uu-ppsk-perkuat-mandat-lpei-untuk-meningkatkan-ekspor": {
+  "file": "LPEI\\Informasi Publik\\UU PPSK Perkuat Mandat LPEI untuk Meningkatkan Ekspor [a515ca61].txt",
+  "saved_at": "2026-09-29T12:26:17"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengesahan-uu-ppsk-lpei-apresiasi-dukungan-pemerintah-dan-dpr-bagi-peningkatan-ekspor": {
+  "file": "LPEI\\Informasi Publik\\Pengesahan UU PPSK, LPEI Apresiasi Dukungan Pemerintah dan DPR bagi Peningkatan Ekspor [c5e68473].txt",
+  "saved_at": "2026-09-29T12:26:18"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dukung-gerakan-antikorupsi-lpei-partisipasi-dalam-puncak-hakordia-2022": {
+  "file": "LPEI\\Informasi Publik\\Dukung Gerakan Antikorupsi, LPEI Partisipasi dalam Puncak Hakordia 2022 [d98c67f5].txt",
+  "saved_at": "2026-09-29T12:26:19"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-tegas-mendukung-penegakan-hukum-dan-menerapkan-tata-kelola-perusahaan-yang-baik": {
+  "file": "LPEI\\Informasi Publik\\LPEI Tegas Mendukung Penegakan Hukum dan Menerapkan Tata Kelola Perusahaan yang Baik [3bcf27ab].txt",
+  "saved_at": "2026-09-29T12:26:20"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pertemuan-pimpinan-lpei-dan-group-ceo-standard-chartered-bank-bahas-kolaborasi-mengembangkan-ekspor-ke-pasar-non-tradisional-dan-esg": {
+  "file": "LPEI\\Informasi Publik\\Pertemuan Pimpinan LPEI dan Group CEO Standard Chartered Bank Bahas Kolaborasi Mengembangkan Ekspor ke Pasar N [2b73a659].txt",
+  "saved_at": "2026-09-29T12:26:21"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dan-exim-bank-se-asia-bahas-ketahanan-ekonomi-pasca-pandemi": {
+  "file": "LPEI\\Informasi Publik\\LPEI dan Exim Bank se-Asia Bahas Ketahanan Ekonomi Pasca Pandemi [6189a571].txt",
+  "saved_at": "2026-09-29T12:26:22"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-salurkan-bantuan-bencana-gempa-cianjur": {
+  "file": "LPEI\\Informasi Publik\\LPEI Salurkan Bantuan Bencana Gempa Cianjur [5ba2fae3].txt",
+  "saved_at": "2026-09-29T12:26:23"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/hasil-riset-with-or-without-jaminah-lpei-raih-juara-i": {
+  "file": "LPEI\\Informasi Publik\\Hasil Riset ”With or Without Jaminah” LPEI Raih Juara I [130249b8].txt",
+  "saved_at": "2026-09-29T12:26:24"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-gandeng-kejaksaan-di-bidang-perdata-dan-tata-usaha-negara-untuk-tingkatkan-tata-kelola-lembaga-yang-baik": {
+  "file": "LPEI\\Informasi Publik\\LPEI Gandeng Kejaksaan di Bidang Perdata dan Tata Usaha Negara untuk Tingkatkan Tata Kelola Lembaga yang Baik [a2298c53].txt",
+  "saved_at": "2026-09-29T12:26:25"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/saluran-wise-lpei-diapresiasi-kemenkeu-sebagai-langkah-melawan-fraud": {
+  "file": "LPEI\\Informasi Publik\\Saluran WISE LPEI Diapresiasi Kemenkeu sebagai Langkah Melawan Fraud [1b0d4abb].txt",
+  "saved_at": "2026-09-29T12:26:26"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kolaborasi-lpei-dengan-bni-tingkatkan-kapasitas-pelaku-umkm-dalam-ekosistem-ekspor-22": {
+  "file": "LPEI\\Informasi Publik\\Kolaborasi LPEI dengan BNI Tingkatkan Kapasitas Pelaku UMKM dalam Ekosistem Ekspor - 22 [4844f34d].txt",
+  "saved_at": "2026-09-29T12:26:27"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dorong-ekspor-nasional-lpei-wujudkan-komitmen-melalui-kerjasama-pemasaran-produk-asuransi": {
+  "file": "LPEI\\Informasi Publik\\Dorong Ekspor Nasional, LPEI Wujudkan Komitmen Melalui Kerjasama Pemasaran Produk Asuransi [4fa88d4b].txt",
+  "saved_at": "2026-09-29T12:26:28"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/perkuat-layanan-ekspor-bsi-tingkatkan-kerjasama-dengan-lpei": {
+  "file": "LPEI\\Informasi Publik\\Perkuat Layanan Ekspor, BSI tingkatkan kerjasama dengan LPEI [08d37b46].txt",
+  "saved_at": "2026-09-29T12:26:29"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-perkuat-komitmen-dorong-ekspor-nasional-berkelanjutan-lewat-esg": {
+  "file": "LPEI\\Informasi Publik\\LPEI Perkuat Komitmen Dorong Ekspor Nasional Berkelanjutan Lewat ESG [13bbefe5].txt",
+  "saved_at": "2026-09-29T12:26:30"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/riset-bersama-lpei-dan-pln-memetakan-kebutuhan-listrik-wilayah-untuk-peningkatan-ekspor": {
+  "file": "LPEI\\Informasi Publik\\Riset Bersama LPEI dan PLN Memetakan Kebutuhan Listrik Wilayah untuk Peningkatan Ekspor [c9831047].txt",
+  "saved_at": "2026-09-29T12:26:31"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/gubernur-jawa-timur-apresiasi-lpei-dan-bank-jatim-yang-mendorong-ekspor-semakin-berkembang": {
+  "file": "LPEI\\Informasi Publik\\Gubernur Jawa Timur Apresiasi LPEI dan Bank Jatim yang Mendorong Ekspor Semakin Berkembang [d13df42d].txt",
+  "saved_at": "2026-09-29T12:26:34"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/permatabank-perkuat-kerja-sama-dengan-lembaga-pembiayaan-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\PermataBank Perkuat Kerja Sama Dengan Lembaga Pembiayaan Ekspor Indonesia [993c974e].txt",
+  "saved_at": "2026-09-29T12:26:35"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-gula-kelapa-banyumas-mendunia-tembus-ekspor-10-negara": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong Gula Kelapa Banyumas Mendunia Tembus Ekspor 10 Negara [9214f665].txt",
+  "saved_at": "2026-09-29T12:26:36"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lelang-pengadaan-sewa-komputer": {
+  "file": "LPEI\\Informasi Publik\\Lelang Pengadaan Sewa Komputer [35c84c2e].txt",
+  "saved_at": "2026-09-29T12:26:37"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dan-bca-kembangkan-destinasi-pariwisata-super-prioritas-labuan-bajo-untuk-ciptakan-devisa-pariwisata": {
+  "file": "LPEI\\Informasi Publik\\LPEI dan BCA Kembangkan Destinasi Pariwisata Super Prioritas Labuan Bajo untuk Ciptakan Devisa Pariwisata [5a8cb0c9].txt",
+  "saved_at": "2026-09-29T12:26:38"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/publikasi-lembaga-alternatif-penyelesaian-sengketa-sektor-jasa-keuanganlaps-sjk": {
+  "file": "LPEI\\Informasi Publik\\Publikasi Lembaga Alternatif Penyelesaian Sengketa - Sektor Jasa Keuangan(LAPS-SJK) [24443956].txt",
+  "saved_at": "2026-09-29T12:26:39"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dan-asuransi-asei-dorong-pertumbuhan-ekspor-nasional-dengan-asuransi-ekspor": {
+  "file": "LPEI\\Informasi Publik\\LPEI dan Asuransi Asei Indonesia Dorong Pertumbuhan Ekspor Nasional Dengan Asuransi Ekspor [4b60cab5].txt",
+  "saved_at": "2026-09-29T12:26:40"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/rempah-indonesia-mendunia-jadi-sumber-devisa-dari-bumbu-dan-herba": {
+  "file": "LPEI\\Informasi Publik\\Rempah Indonesia Mendunia Jadi Sumber Devisa dari Bumbu dan Herba [90e307bb].txt",
+  "saved_at": "2026-09-29T12:26:41"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-implementasi-indonesia-export-ecosystem-platform": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Implementasi Indonesia Export Ecosystem Platform [5117adad].txt",
+  "saved_at": "2026-09-29T12:26:42"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dukung-gerbong-kereta-made-in-indonesia-ekspor-ke-selandia-baru": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dukung Gerbong Kereta Made in Indonesia Ekspor ke Selandia Baru [d0132c72].txt",
+  "saved_at": "2026-09-29T12:26:43"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/berdayakan-perempuan-lpei-dorong-produk-home-decor-dan-kerupuk-asal-jawa-timur-tembus-pasar-ekspor": {
+  "file": "LPEI\\Informasi Publik\\Berdayakan Perempuan, LPEI Dorong Produk Home Decor dan Kerupuk Asal Jawa Timur Tembus Pasar Ekspor [1bc20034].txt",
+  "saved_at": "2026-09-29T12:26:44"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/bangga-kakao-jembrana-raih-cacao-of-excellence-silver-award-2023": {
+  "file": "LPEI\\Informasi Publik\\Bangga, Kakao Jembrana Raih Cacao of Excellence Silver Award 2023 [6475c987].txt",
+  "saved_at": "2026-09-29T12:26:45"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pernyataan-resmi-lembaga-pembiayaan-ekspor-indonesia-lpei-terkait-konferensi-pers-menteri-keuangan-dan-jaksa-agung-pada-18-maret-2024": {
+  "file": "LPEI\\Informasi Publik\\Pernyataan Resmi Lembaga Pembiayaan Ekspor Indonesia (LPEI) terkait Konferensi Pers Menteri Keuangan dan Jaksa [c27eb3df].txt",
+  "saved_at": "2026-09-29T12:26:46"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dari-depok-adisher-leather-menembus-pasar-internasional": {
+  "file": "LPEI\\Informasi Publik\\Dari Depok Adisher Leather Menembus Pasar Internasional [a51285bd].txt",
+  "saved_at": "2026-09-29T12:26:47"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dari-depok-adisher-leather-menembus-pasar-internasional-1": {
+  "file": "LPEI\\Informasi Publik\\Dari Depok Adisher Leather Menembus Pasar Internasional [a51285bd].txt",
+  "saved_at": "2026-09-29T12:26:48"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-104-pelaku-ukm-perluas-pasar-ekspor-di-awal-2024": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong 104 Pelaku UKM Perluas Pasar Ekspor di Awal 2024 [8bb9a5b2].txt",
+  "saved_at": "2026-09-29T12:26:49"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/ekspor-batik-aromaterapi-tingkatkan-kesejahteraan-perajin-perempuan-madura": {
+  "file": "LPEI\\Informasi Publik\\Ekspor Batik Aromaterapi Tingkatkan Kesejahteraan Perajin Perempuan Madura [45173474].txt",
+  "saved_at": "2026-09-29T12:26:50"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kolaborasi-lpei-dan-diaspora-indonesia-buka-akses-pasar-ribuan-produk-ukm-indonesia-ke-kanada": {
+  "file": "LPEI\\Informasi Publik\\Kolaborasi LPEI dan Diaspora Indonesia Buka Akses Pasar Ribuan Produk UKM Indonesia ke Kanada [3ca062df].txt",
+  "saved_at": "2026-09-29T12:26:51"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-integrated-originating-system-fase-1-loan-originating-system-pembiayaan": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Integrated Originating System Fase 1 (Loan Originating System Pembiayaan) [37938b4f].txt",
+  "saved_at": "2026-09-29T12:26:52"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/seleksi-direktur-pelaksana": {
+  "file": "LPEI\\Informasi Publik\\Seleksi Direktur Pelaksana [5fc1b335].txt",
+  "saved_at": "2026-09-29T12:26:53"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/ekspor-ke-pasar-global-tumbuh-lpei-tingkatkan-daya-saing-eksportir-jawa-timur": {
+  "file": "LPEI\\Informasi Publik\\Ekspor ke Pasar Global Tumbuh, LPEI Tingkatkan Daya Saing Eksportir Jawa Timur [27a75d2d].txt",
+  "saved_at": "2026-09-29T12:26:54"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/menjadi-tren-masa-depan-lpei-dorong-produk-organik-indonesia-berani-mendunia": {
+  "file": "LPEI\\Informasi Publik\\Menjadi Tren Masa Depan, LPEI Dorong Produk Organik Indonesia Berani Mendunia [71b07447].txt",
+  "saved_at": "2026-09-29T12:26:55"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-ulang-integrated-originating-system-fase-1-loan-originating-system-pembiayaan": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan (Ulang) Integrated Originating System Fase 1 (Loan Originating System Pembiayaan) [65df2951].txt",
+  "saved_at": "2026-09-29T12:26:56"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-jasa-konsultan-aktuaria-implementasi-psak-74117": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Jasa Konsultan Aktuaria Implementasi PSAK 74-117 [bea21e00].txt",
+  "saved_at": "2026-09-29T12:26:57"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dan-asei-perkuat-kerja-sama-tingkatkan-daya-saing-ekspor-ukm": {
+  "file": "LPEI\\Informasi Publik\\LPEI dan ASEI Perkuat Kerja Sama Tingkatkan Daya Saing Ekspor UKM [9eb68c6d].txt",
+  "saved_at": "2026-09-29T12:26:58"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-enhancement-datawarehouse-amp-mis-reporting-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Enhancement Datawarehouse & MIS Reporting System [07d310aa].txt",
+  "saved_at": "2026-09-29T12:26:59"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-enhancement-datawarehouse-mis-reporting-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Enhancement Datawarehouse & MIS Reporting System [f95aded4].txt",
+  "saved_at": "2026-09-29T12:27:00"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-ukm-jawa-tengah-tingkatkan-daya-saing-produk-unggulan-di-pasar-global": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong UKM Jawa Tengah Tingkatkan Daya Saing Produk Unggulan di Pasar Global [940da787].txt",
+  "saved_at": "2026-09-29T12:27:01"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/ekspor-handicraft-dan-home-decor-indonesia-tumbuh-di-tengah-tantangan-ekonomi-global": {
+  "file": "LPEI\\Informasi Publik\\Ekspor Handicraft dan Home Decor Indonesia Tumbuh Di Tengah Tantangan Ekonomi Global [c73ef676].txt",
+  "saved_at": "2026-09-29T12:27:02"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/penugasan-baru-di-smv-kemenkeu-lpei-ubah-susunan-direktur-pelaksana": {
+  "file": "LPEI\\Informasi Publik\\Penugasan Baru di SMV Kemenkeu, LPEI Ubah Susunan Direktur Pelaksana [b8255733].txt",
+  "saved_at": "2026-09-29T12:27:03"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-infrastruktur-pendukung-modernisasi-core-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Infrastruktur Pendukung Modernisasi Core System [00cef969].txt",
+  "saved_at": "2026-09-29T12:27:04"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/mewujudkan-pertumbuhan-berkelanjutan-lpei-memperkuat-tata-kelola-dan-mitigasi-risiko-dalam-penyertaan-modal-negara": {
+  "file": "LPEI\\Informasi Publik\\Mewujudkan Pertumbuhan Berkelanjutan, LPEI Memperkuat Tata Kelola dan Mitigasi Risiko dalam Penyertaan Modal N [ebd9ce97].txt",
+  "saved_at": "2026-09-29T12:27:05"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-warranty-support-perangkat-palo-alto-network": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Warranty & Support Perangkat Palo Alto Network [85e16f91].txt",
+  "saved_at": "2026-09-29T12:27:06"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-middleware-enterprise-service-bus-esb-aplikasi-middleware-payment-system-40mps41": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Middleware Enterprise Service Bus (ESB) & Aplikasi Middleware Payment System [344b2990].txt",
+  "saved_at": "2026-09-29T12:27:07"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/manfaatkan-limbah-sawit-produk-lidi-indonesia-jadi-sumber-devisa": {
+  "file": "LPEI\\Informasi Publik\\Manfaatkan Limbah Sawit, Produk Lidi Indonesia Jadi Sumber Devisa [afe9b592].txt",
+  "saved_at": "2026-09-29T12:27:08"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/perubahan-susunan-komite-audit-lembaga-pembiayaan-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Perubahan Susunan Komite Audit Lembaga Pembiayaan Ekspor Indonesia [ad344b36].txt",
+  "saved_at": "2026-09-29T12:27:09"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/proyeksi-pertumbuhan-ekspor-jakarta-meningkat-hingga-tahun-2025": {
+  "file": "LPEI\\Informasi Publik\\Proyeksi Pertumbuhan Ekspor Jakarta Meningkat Hingga Tahun 2025 [37c96bf1].txt",
+  "saved_at": "2026-09-29T12:27:10"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renewal-lisensi-microsoft-365": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renewal Lisensi Microsoft 365 [84f3e030].txt",
+  "saved_at": "2026-09-29T12:27:12"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dorong-eksportir-indonesia-garap-pasar-afrika-lpei-sediakan-fasilitas-ekspor-kawasan": {
+  "file": "LPEI\\Informasi Publik\\Dorong Eksportir Indonesia Garap Pasar Afrika, LPEI Sediakan Fasilitas Ekspor Kawasan [b647414b].txt",
+  "saved_at": "2026-09-29T12:27:12"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/desa-devisa-tenun-sagu-dan-kopi-gayo-jadi-penggerak-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Desa Devisa Tenun, Sagu, dan Kopi Gayo Jadi Penggerak Ekspor Indonesia [76e371c0].txt",
+  "saved_at": "2026-09-29T12:27:13"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-perangkat-web-application-firewall-waf-adc-big-ip-f5-i4600-i5800": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Perangkat Web Application Firewall (WAF) ADC Big IP F5 i4600 & i5800 [865101f3].txt",
+  "saved_at": "2026-09-29T12:27:14"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/uk-export-finance-bersama-indonesia-eximbank-bersinergi-untuk-menciptakan-peluang-bisnis-baru": {
+  "file": "LPEI\\Informasi Publik\\UK Export Finance Bersama Indonesia Eximbank Bersinergi Untuk Menciptakan Peluang Bisnis Baru [5446fff6].txt",
+  "saved_at": "2026-09-29T12:27:15"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-warranty-support-perangkat-wan-firewall-fortigate-tahun-2024-2027": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Warranty & Support Perangkat WAN Firewall Fortigate Tahun 2024-2027 [85055108].txt",
+  "saved_at": "2026-09-29T12:27:16"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-implementasi-integrated-regulatory-reporting-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Implementasi Integrated Regulatory Reporting System [79707480].txt",
+  "saved_at": "2026-09-29T12:27:17"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/dorong-ekspor-lpei-hadirkan-pelaku-usaha-ekspor-berkelanjutan-untuk-naik-kelas-dalam-trade-expo-indonesia-2024": {
+  "file": "LPEI\\Informasi Publik\\Dorong Ekspor, LPEI Hadirkan Pelaku Usaha Ekspor Berkelanjutan untuk Naik Kelas dalam Trade Expo Indonesia 202 [9bd1a1c4].txt",
+  "saved_at": "2026-09-29T12:27:18"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/mitra-binaan-lpei-bukukan-potensi-transaksi-rp5-miliar-di-tei-2024-perluas-pasar-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Mitra Binaan LPEI Bukukan Potensi Transaksi Rp5 Miliar di TEI 2024, Perluas Pasar Ekspor Indonesia [dde77056].txt",
+  "saved_at": "2026-09-29T12:27:19"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-it-outsourcing-modernisasi-core-system-paket-i": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan IT Outsourcing Modernisasi Core System - Paket I [bc7f4cbe].txt",
+  "saved_at": "2026-09-29T12:27:20"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-it-outsourcing-modernisasi-core-system-paket-iii": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan IT Outsourcing Modernisasi Core System - Paket II [2fab10b3].txt",
+  "saved_at": "2026-09-29T12:27:21"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-it-outsourcing-modernisasi-core-system-paket-iv": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan IT Outsourcing Modernisasi Core System - Paket IV [66103c94].txt",
+  "saved_at": "2026-09-29T12:27:22"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-it-outsourcing-modernisasi-core-system-paket-iii-1": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan IT Outsourcing Modernisasi Core System - Paket III [7b4ac65b].txt",
+  "saved_at": "2026-09-29T12:27:23"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-ukm-papua-menjadi-eksportir-andalan": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong UKM Papua Menjadi Eksportir Andalan [06b0dbd5].txt",
+  "saved_at": "2026-09-29T12:27:24"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/ghana-export-import-bank-pelajari-inovasi-dan-strategi-indonesia-eximbank-dalam-pembiayaan-ekspor": {
+  "file": "LPEI\\Informasi Publik\\Ghana Export-Import Bank Pelajari Inovasi dan Strategi Indonesia Eximbank dalam Pembiayaan Ekspor [29d3256a].txt",
+  "saved_at": "2026-09-29T12:27:25"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dukung-ekspansi-richeese-factory-di-malaysia-dengan-fasilitas-overseas-financing": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dukung Ekspansi Richeese Factory di Malaysia dengan Fasilitas Overseas Financing [f6b9e958].txt",
+  "saved_at": "2026-09-29T12:27:26"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/perubahan-susunan-komite-audit-lembaga-pembiayaan-ekspor-indonesia-1-1": {
+  "file": "LPEI\\Informasi Publik\\Perubahan Susunan Komite Audit Lembaga Pembiayaan Ekspor Indonesia [a87b4d1d].txt",
+  "saved_at": "2026-09-29T12:27:27"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/menjadi-primadona-lpei-dorong-pertumbuhan-ekspor-tumbuhan-superfood-kelor": {
+  "file": "LPEI\\Informasi Publik\\Menjadi Primadona, LPEI Dorong Pertumbuhan Ekspor Tumbuhan Superfood Kelor [b3829007].txt",
+  "saved_at": "2026-09-29T12:27:28"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-enhancement-storage-backup-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Enhancement Storage Backup System [f5accf02].txt",
+  "saved_at": "2026-09-29T12:27:29"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-warranty-support-perangkat-cisco-network-access-control-nac": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Warranty & Support Perangkat Cisco Network Access Control (NAC) [f9092f47].txt",
+  "saved_at": "2026-09-29T12:27:30"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-lisensi-software-microsoft-adobe-citrix": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Lisensi Software (Microsoft, Adobe, Citrix) [33ceb0b2].txt",
+  "saved_at": "2026-09-29T12:27:31"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lelang-pengadaan-application-performance-monitoring": {
+  "file": "LPEI\\Informasi Publik\\Lelang Pengadaan Application Performance Monitoring [d86c58ae].txt",
+  "saved_at": "2026-09-29T12:27:32"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/sinergi-lpei-dan-bio-farma-dukung-ekspor-farmasi-indonesia-ke-160-negara-melalui-pke-industri-farmasi-dan-alat-kesehatan": {
+  "file": "LPEI\\Informasi Publik\\Sinergi LPEI dan Bio Farma, Dukung Ekspor Farmasi Indonesia ke 160 Negara Melalui PKE Industri Farmasi dan Ala [88ad5d5c].txt",
+  "saved_at": "2026-09-29T12:27:33"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-application-document-management-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Application Document Management System [45b75ba3].txt",
+  "saved_at": "2026-09-29T12:27:34"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-aplikasi-secure-web-gateway": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Aplikasi Secure Web Gateway [1acd16fb].txt",
+  "saved_at": "2026-09-29T12:27:35"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/seleksi-chief-of-it-operation": {
+  "file": "LPEI\\Informasi Publik\\Seleksi Chief of IT & Operation [f0b0d7fb].txt",
+  "saved_at": "2026-09-29T12:27:36"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/desa-devisa-gula-aren-maros-maniskan-dunia-dan-tingkatkan-kesejahteraan-1": {
+  "file": "LPEI\\Informasi Publik\\Desa Devisa Gula Aren Maros, Maniskan Dunia dan Tingkatkan Kesejahteraan [3babce30].txt",
+  "saved_at": "2026-09-29T12:27:37"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/meningkatkan-daya-saing-gula-aren-banten-tembus-ekspor-melalui-program-desa-devisa-lpei": {
+  "file": "LPEI\\Informasi Publik\\Meningkatkan Daya Saing Gula Aren Banten Tembus Ekspor Melalui Program Desa Devisa LPEI [f09caf3b].txt",
+  "saved_at": "2026-09-29T12:27:38"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/perubahan-susunan-pengurus-lembaga-pembiayaan-ekspor-indonesia-lpeiindonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Perubahan Susunan Pengurus Lembaga Pembiayaan Ekspor Indonesia (LPEI)-Indonesia Eximbank [48135d38].txt",
+  "saved_at": "2026-09-29T12:27:39"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/mendorong-ekspor-nasional-lpei-salurkan-pembiayaan-pke-lebih-dari-rp7-triliun-di-2024": {
+  "file": "LPEI\\Informasi Publik\\Mendorong Ekspor Nasional, LPEI Salurkan Pembiayaan PKE Lebih dari Rp7 Triliun di 2024 [bbaf743f].txt",
+  "saved_at": "2026-09-29T12:27:40"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/sinergi-strategis-btn-dan-lpei-dorong-pertumbuhan-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Sinergi Strategis BTN dan LPEI Dorong Pertumbuhan Ekspor Indonesia [3272f6f7].txt",
+  "saved_at": "2026-09-29T12:27:41"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/rfc-2350-lpei-csirt": {
+  "file": "LPEI\\Informasi Publik\\RFC 2350 LPEI-CSIRT [b349e3ed].txt",
+  "saved_at": "2026-09-29T12:27:42"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/transformasi-limbah-bambu-menjadi-produk-ekspor-patung-bebek-dari-surakarta-menuju-jerman": {
+  "file": "LPEI\\Informasi Publik\\Transformasi Limbah Bambu Menjadi Produk Ekspor, Patung Bebek dari Surakarta Menuju Jerman [2955d01c].txt",
+  "saved_at": "2026-09-29T12:27:43"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/membangun-pertumbuhan-bisnis-yang-sehat-dan-berkelanjutan-lpei-catatkan-kinerja-positif-di-2024": {
+  "file": "LPEI\\Informasi Publik\\Membangun Pertumbuhan Bisnis yang Sehat dan Berkelanjutan, LPEI Catatkan Kinerja Positif di 2024 [7f6fadf5].txt",
+  "saved_at": "2026-09-29T12:27:44"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lelang-pengadaan-peremajaan-dan-technology-refreshment-infrastruktur-it-non-core": {
+  "file": "LPEI\\Informasi Publik\\Lelang Pengadaan Peremajaan dan Technology Refreshment Infrastruktur IT Non-Core [5aba6e77].txt",
+  "saved_at": "2026-09-29T12:27:45"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lelangpengadaan-renewal-subscription-support-sophos-malware-protection-server-tahun-2025-2028": {
+  "file": "LPEI\\Informasi Publik\\Lelang Pengadaan Renewal Subscription & Support Sophos Malware Protection Server Tahun 2025-2028 [cdf735d5].txt",
+  "saved_at": "2026-09-29T12:27:46"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pernyataan-resmi-lembaga-pembiayaan-ekspor-indonesia-lpei-terkait-isu-hukum": {
+  "file": "LPEI\\Informasi Publik\\Pernyataan Resmi Lembaga Pembiayaan Ekspor Indonesia (LPEI) terkait Isu Hukum [e058128e].txt",
+  "saved_at": "2026-09-29T12:27:47"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/komitmen-lpei-perkuat-tata-kelola-dan-anti-gratifikasi-untuk-dorong-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Komitmen LPEI Perkuat Tata Kelola dan Anti Gratifikasi untuk Dorong Ekspor Nasional [e7809c2b].txt",
+  "saved_at": "2026-09-29T12:27:48"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lpei-dorong-ekspansi-industri-farmasi-indonesia-ke-pasar-global": {
+  "file": "LPEI\\Informasi Publik\\LPEI Dorong Ekspansi Industri Farmasi Indonesia ke Pasar Global [802d5036].txt",
+  "saved_at": "2026-09-29T12:27:49"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lelang-pengadaanlisensi-software-microsoft-adobe-citrixlembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Lelang Pengadaan Lisensi Software (Microsoft, Adobe, Citrix) Lembaga Pembiayaan Ekspor Indonesia (Indonesia Ex [871a6610].txt",
+  "saved_at": "2026-09-29T12:27:50"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-dan-saudi-exim-bank-dorong-langkah-strategis-peningkatan-perdagangan-kedua-negara": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank dan Saudi EXIM Bank Dorong Langkah Strategis Peningkatan Perdagangan Kedua Negara [1ebc2a09].txt",
+  "saved_at": "2026-09-29T12:27:52"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/peluang-ekspor-indonesia-di-tengah-tantangan-potensi-perang-tarif-amerika-serikat-dan-tiongkok": {
+  "file": "LPEI\\Informasi Publik\\Peluang Ekspor Indonesia di Tengah Tantangan Potensi Perang Tarif Amerika Serikat dan Tiongkok [384c6bcb].txt",
+  "saved_at": "2026-09-29T12:27:53"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/buku-road-to-roterdam": {
+  "file": "LPEI\\Informasi Publik\\Buku Road to Roterdam [ced853c1].txt",
+  "saved_at": "2026-09-29T12:27:54"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/solusi-ekspor-di-tengah-perang-tarif-lpei-dan-kbri-belanda-tawarkan-jalan-baru-ke-eropa-lewat-rotterdam": {
+  "file": "LPEI\\Informasi Publik\\Solusi Ekspor di Tengah Perang Tarif, LPEI dan KBRI Belanda Tawarkan Jalan Baru ke Eropa Lewat Rotterdam [a5d94a4a].txt",
+  "saved_at": "2026-09-29T12:27:55"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-sewa-kendaraan-dinas-operasional-kantor-pusat-dan-kantor-jaringan-lembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Sewa Kendaraan Dinas Operasional Kantor Pusat dan Kantor Jaringan Lembaga Pembiayaan Ekspor Indonesi [e8434567].txt",
+  "saved_at": "2026-09-29T12:27:56"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/sinergi-strategis-lpei-dan-bank-mandiri-dorong-akselerasi-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Sinergi Strategis LPEI dan Bank Mandiri Dorong Akselerasi Ekspor Nasional [7a5d2d93].txt",
+  "saved_at": "2026-09-29T12:27:57"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/ekspor-air-dan-minuman-tanpa-alkohol-ri-cetak-rekor-tembus-usd16421-juta": {
+  "file": "LPEI\\Informasi Publik\\Ekspor Air dan Minuman Tanpa Alkohol RI Cetak Rekor, Tembus USD164,21 Juta [117875bd].txt",
+  "saved_at": "2026-09-29T12:27:58"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/export-insight-ekspor-jawa-tengah-tumbuh-di-tengah-ketidakpastian-global": {
+  "file": "LPEI\\Informasi Publik\\EXPORT INSIGHT - Ekspor Jawa Tengah Tumbuh di Tengah Ketidakpastian Global [9c15ede9].txt",
+  "saved_at": "2026-09-29T12:27:59"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/lelang-pengadaansewa-laptop-pegawai": {
+  "file": "LPEI\\Informasi Publik\\Lelang Pengadaan Sewa Laptop Pegawai [18683f93].txt",
+  "saved_at": "2026-09-29T12:28:00"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kemitraan-strategis-lpei-dan-maybank-indonesia-dorong-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Kemitraan Strategis LPEI dan Maybank Indonesia Dorong Ekspor Nasional [0fdbb9d0].txt",
+  "saved_at": "2026-09-29T12:28:01"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/strategi-indonesia-eximbank-dan-duta-besar-indonesia-dalam-diplomasi-ekonomi-perluas-akses-ekspor-afrika": {
+  "file": "LPEI\\Informasi Publik\\Strategi Indonesia Eximbank dan Duta Besar Indonesia dalam Diplomasi Ekonomi Perluas Akses Ekspor Afrika [24a03d5f].txt",
+  "saved_at": "2026-09-29T12:28:02"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/sinergi-strategis-indonesia-eximbank-dengan-petro-oxo-nusantara-untuk-dorong-ekspor-petrokimia-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Sinergi Strategis Indonesia Eximbank dengan Petro Oxo Nusantara untuk Dorong Ekspor Petrokimia Indonesia [a2435c06].txt",
+  "saved_at": "2026-09-29T12:28:03"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/buku-jawa-tengah-berani-mendunia": {
+  "file": "LPEI\\Informasi Publik\\Buku Jawa Tengah Berani Mendunia [227f94d3].txt",
+  "saved_at": "2026-09-29T12:28:04"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/jawa-tengah-berani-mendunia-strategi-ekspor-baru-diluncurkan-di-hut-ke-80": {
+  "file": "LPEI\\Informasi Publik\\Jawa Tengah Berani Mendunia, Strategi Ekspor Baru Diluncurkan di HUT ke-80 [93487092].txt",
+  "saved_at": "2026-09-29T12:28:05"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pemberitahuan-relokasi-kantor-lpei-cabang-batam": {
+  "file": "LPEI\\Informasi Publik\\Pemberitahuan Relokasi Kantor LPEI Cabang Batam [b74936f5].txt",
+  "saved_at": "2026-09-29T12:28:06"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kinerja-positif-indonesia-eximbank-fokus-pelaksanaan-mandat-dorong-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Kinerja Positif, Indonesia Eximbank Fokus Pelaksanaan Mandat Dorong Ekspor Nasional [8f16e5ac].txt",
+  "saved_at": "2026-09-29T12:28:07"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/program-desa-bisa-ekspor-siap-jadi-lokomotif-ekspor-indonesia-1": {
+  "file": "LPEI\\Informasi Publik\\Program Desa BISA Ekspor Siap Jadi Lokomotif Ekspor Indonesia [7051bd64].txt",
+  "saved_at": "2026-09-29T12:28:08"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renewal-lisensi-microsoft-365-tahun-2025-2026": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renewal Lisensi Microsoft 365 Tahun 2025-2026 [3b24ab3d].txt",
+  "saved_at": "2026-09-29T12:28:10"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-mantapkan-posisi-eksportir-plywood-terbesar-kedua-dunia": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Mantapkan Posisi Eksportir Plywood Terbesar Kedua Dunia [c3a14cc6].txt",
+  "saved_at": "2026-09-29T12:28:10"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-hadirkan-14-pelaku-usaha-di-tei-2025-untuk-perluas-akses-pasar-global": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Hadirkan 14 Pelaku Usaha di TEI 2025 untuk Perluas Akses Pasar Global [e63d1607].txt",
+  "saved_at": "2026-09-29T12:28:12"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kolaborasi-strategis-indonesia-eximbank-dan-icbc-indonesia-tingkatkan-daya-saing-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Kolaborasi Strategis Indonesia Eximbank dan ICBC Indonesia Tingkatkan Daya Saing Ekspor Nasional [486aabf4].txt",
+  "saved_at": "2026-09-29T12:28:12"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-tandatangani-letter-of-intent-untuk-perkuat-kerja-sama-investasi-syariah-dan-dukung-sektor-keuangan-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Tandatangani Letter of Intent untuk Perkuat Kerja Sama Investasi Syariah dan Dukung Sektor  [da6b88ba].txt",
+  "saved_at": "2026-09-29T12:28:13"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/mitra-binaan-indonesia-eximbank-garap-potensi-transaksi-rp525-miliar-di-tei-2025": {
+  "file": "LPEI\\Informasi Publik\\Mitra Binaan Indonesia Eximbank Garap Potensi Transaksi Rp52,5 Miliar di TEI 2025 [72f4983c].txt",
+  "saved_at": "2026-09-29T12:28:14"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/surat-edaran-tentang-kebijakan-umum-sistem-manajemen-anti-penyuapan-lpei": {
+  "file": "LPEI\\Informasi Publik\\Surat Edaran tentang Kebijakan Umum Sistem Manajemen Anti Penyuapan LPEI [45889ce8].txt",
+  "saved_at": "2026-09-29T12:28:15"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kepercayaan-kreditur-meningkat-indonesia-eximbank-siap-perkuat-mandat-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Kepercayaan Kreditur Meningkat, Indonesia Eximbank Siap Perkuat Mandat Ekspor Indonesia [eef3fa62].txt",
+  "saved_at": "2026-09-29T12:28:16"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-perkuat-integrasi-regional-dan-ekspor-dalam-aebf-2025": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Perkuat Integrasi Regional dan Ekspor dalam AEBF 2025 [6753fdd0].txt",
+  "saved_at": "2026-09-29T12:28:17"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kementerian-perindustrian-dan-indonesia-eximbank-kolaborasi-dorong-ikm-berorientasi-ekspor-naik-kelas": {
+  "file": "LPEI\\Informasi Publik\\Kementerian Perindustrian dan Indonesia Eximbank Kolaborasi Dorong IKM Berorientasi Ekspor Naik Kelas [37f797d4].txt",
+  "saved_at": "2026-09-29T12:28:18"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-dorong-potensi-ekspor-kemiri-nusa-tenggara-barat": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Dorong Potensi Ekspor Kemiri Nusa Tenggara Barat [183e91ab].txt",
+  "saved_at": "2026-09-29T12:28:19"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/tegaskan-komitmen-integritas-indonesia-eximbank-raih-sertifikasi-sistem-manajemen-anti-penyuapan": {
+  "file": "LPEI\\Informasi Publik\\Tegaskan Komitmen Integritas, Indonesia Eximbank Raih Sertifikasi Sistem Manajemen Anti Penyuapan [75c08400].txt",
+  "saved_at": "2026-09-29T12:28:20"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/direktur-jenderal-kekayaan-negara-lantik-ketua-dan-anggota-dewan-direksi-lpei-tegaskan-ekspor-sebagai-instrumen-pertumbuhan-ekonomi-1": {
+  "file": "LPEI\\Informasi Publik\\Negara di kantor LPEI [86e4db68].txt",
+  "saved_at": "2026-09-29T12:28:22"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/penjaminan-dan-asuransi-ekspor-kunci-hadapi-perubahan-global-perdagangan-internasional": {
+  "file": "LPEI\\Informasi Publik\\Penjaminan dan Asuransi Ekspor Kunci Hadapi Perubahan Global Perdagangan Internasional [571c491c].txt",
+  "saved_at": "2026-09-29T12:28:24"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/madu-pelawan-pulau-bangka-menuju-pasar-global-bersama-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Madu Pelawan Bangka Tembus Pasar Global - Dukungan Indonesia Eximbank [81c77e17].txt",
+  "saved_at": "2026-09-29T12:28:25"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-capai-level-fase-praktik-yang-baik-dalam-risk-maturity-assessment": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Capai Level Fase Praktik yang Baik dalam Risk Maturity Assessment [ce832675].txt",
+  "saved_at": "2026-09-29T12:28:26"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kinerja-indonesia-eximbank-di-2025-tumbuh-berkelanjutan-dukung-penguatan-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Kinerja Indonesia Eximbank di 2025 Tumbuh Berkelanjutan Dukung Penguatan Ekspor Nasional [5e2eda07].txt",
+  "saved_at": "2026-09-29T12:28:27"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/umkm-indonesia-tembus-pasar-eropa-melalui-marketing-handholding": {
+  "file": "LPEI\\Informasi Publik\\UMKM Indonesia Tembus Pasar Eropa Melalui Marketing Handholding [a200cc1d].txt",
+  "saved_at": "2026-09-29T12:28:29"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-jasa-asuransi-kesehatan-tahun-2026-lembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Jasa Asuransi Kesehatan Tahun 2026 Lembaga Pembiayaan Ekspor Indonesia (Indonesia Eximbank) [d0d5e5f9].txt",
+  "saved_at": "2026-09-29T12:28:30"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/akselerasi-standar-internasional-indonesia-eximbank-gandeng-iif-perkuat-integrasi-esg-dan-persiapan-aksesi-oecd": {
+  "file": "LPEI\\Informasi Publik\\Akselerasi Standar Internasional, Indonesia Eximbank Gandeng IIF Perkuat Integrasi ESG dan Persiapan Aksesi OE [2cbdf3ad].txt",
+  "saved_at": "2026-09-29T12:28:31"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kinerja-pke-lpei-2025-tumbuh-signifikan-perkuat-daya-saing-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\Kinerja PKE LPEI 2025 Tumbuh Signifikan, Perkuat Daya Saing Ekspor Nasional [7eee6b58].txt",
+  "saved_at": "2026-09-29T12:28:31"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/promosi-pop-up-store-dorong-akselerasi-ekspor-indonesia-ke-australia": {
+  "file": "LPEI\\Informasi Publik\\Promosi Pop-up Store Dorong Akselerasi Ekspor Indonesia ke Australia [0ad6805b].txt",
+  "saved_at": "2026-09-29T12:28:32"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renovasi-dan-reinstatement-kantor-surabaya-lembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank-1": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renovasi dan Reinstatement Kantor Surabaya Lembaga Pembiayaan Ekspor Indonesia (Indonesia Eximbank) [2995b416].txt",
+  "saved_at": "2026-09-29T12:28:34"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/gejolak-timur-tengah-picu-lonjakan-harga-minyak-risiko-dan-peluang-ekspor-indonesia": {
+  "file": "LPEI\\Informasi Publik\\Gejolak Timur Tengah Picu Lonjakan Harga Minyak, Risiko dan Peluang Ekspor Indonesia [62e6cc7c].txt",
+  "saved_at": "2026-09-29T12:28:34"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renewal-subscription-lisensi-citrix-tahun-2026-2029-lembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renewal Subscription Lisensi Citrix Tahun 2026-2029 Lembaga Pembiayaan Ekspor Indonesia (Indonesia E [106c5b86].txt",
+  "saved_at": "2026-09-29T12:28:35"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-ulang-renovasi-dan-reinstatement-kantor-surabaya-lembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan (Ulang) Renovasi dan Reinstatement Kantor Surabaya Lembaga Pembiayaan Ekspor Indonesia (Indonesia Ex [0f75bd72].txt",
+  "saved_at": "2026-09-29T12:28:36"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-bukukan-laba-bersih-rp77-miliar-pada-triwulan-i-2026": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Bukukan Laba Bersih Rp77 Miliar pada Triwulan I 2026 [114ff290].txt",
+  "saved_at": "2026-09-29T12:28:37"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/daya-saing-ekspor-minyak-kelapa-indonesia-tetap-kuat-di-tengah-disrupsi-pasokan-global": {
+  "file": "LPEI\\Informasi Publik\\Daya Saing Ekspor Minyak Kelapa Indonesia Tetap Kuat di Tengah Disrupsi Pasokan Global [3dddc329].txt",
+  "saved_at": "2026-09-29T12:28:39"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renewal-secure-web-gateway-tahun-2026-2027-lembaga-pembiayaan-ekspor-indonesia-indonesia-eximbank": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renewal Secure Web Gateway Tahun 2026-2027 Lembaga Pembiayaan Ekspor Indonesia (Indonesia Eximbank) [f69059eb].txt",
+  "saved_at": "2026-09-29T12:28:39"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/kinerja-ekspor-kakao-indonesia-tumbuh-positif-di-tengah-tekanan-pasokan-global": {
+  "file": "LPEI\\Informasi Publik\\Kinerja Ekspor Kakao Indonesia Tumbuh Positif di Tengah Tekanan Pasokan Global [2cfbad1d].txt",
+  "saved_at": "2026-09-29T12:28:40"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-implementasi-new-general-ledger-gl-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Implementasi New General Ledger (GL) System [49225b71].txt",
+  "saved_at": "2026-09-29T12:28:41",
+  "attachments": [
+   [
+    "Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Iklan%20Lelang%20Umum%20New%20General%20Leader%20(GL).pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-ulang-implementasi-anti-money-laundering-aml-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan (Ulang) Implementasi Anti Money Laundering (AML) System [53e4c68a].txt",
+  "saved_at": "2026-09-29T12:28:42",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20lelang.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renovasi-reinstatement-kantor-wilayah-vi-medan": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renovasi & Reinstatement Kantor Wilayah VI Medan [c4120710].txt",
+  "saved_at": "2026-09-29T12:28:43",
+  "attachments": [
+   [
+    "link dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Lelang%20Umum%20Ulang.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/program-perluasan-akses-pasar-indonesia-eximbank-hasilkan-kontrak-ekspor-ke-kanada-senilai-34-miliar-rupiah": {
+  "file": "LPEI\\Informasi Publik\\Program Perluasan Akses Pasar Indonesia Eximbank Hasilkan Kontrak Ekspor ke Kanada Senilai 3,4 Miliar Rupiah [038445b1].txt",
+  "saved_at": "2026-09-29T12:28:45"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-ulang-renovasi-reinstatement-kantor-wilayah-iv-medan": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan (Ulang) Renovasi &Reinstatement Kantor Wilayah IV Medan [93a9a353].txt",
+  "saved_at": "2026-09-29T12:28:45",
+  "attachments": [
+   [
+    "Link Document",
+    "https://www.indonesiaeximbank.go.id/lib/files/09.%20Pengumuman%20Lelang%20Ulang.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renewal-lisensi-microsoft-365-tahun-2026-2027": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renewal Lisensi Microsoft 365 Tahun 2026 - 2027 [c10ff7bf].txt",
+  "saved_at": "2026-09-29T12:28:47",
+  "attachments": [
+   [
+    "Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Lelang%20Umum%20Pengadaan%20Renewal%20Lisensi%20Microsoft%20365%20Tahun%202026%20-%202027.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-jasa-konsultan-kantor-akuntan-publik-kap-untuk-audit-lpei-tahun-2026-dan-audit-program-kemitraan": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Jasa Konsultan Kantor Akuntan Publik (KAP) Untuk Audit LPEI Tahun 2026 dan Audit Program Kemitraan [3b7f2df9].txt",
+  "saved_at": "2026-09-29T12:28:48",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Pengadaan%20Jasa%20Konsultan%20Kantor%20Akuntan%20Publik%20(KAP).pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/permintaan-global-membaik-industri-tekstil-indonesia-berpeluang-perkuat-kinerja-ekspor": {
+  "file": "LPEI\\Informasi Publik\\Permintaan Global Membaik, Industri Tekstil Indonesia Berpeluang Perkuat Kinerja Ekspor [ca8f8036].txt",
+  "saved_at": "2026-09-29T12:28:49"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-ulang-jasa-konsultan-kantor-akuntan-publik-kap-untuk-audit-lpei-tahun-2026-dan-audit-program-kemitraan": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan (Ulang) Jasa Konsultan Kantor Akuntan Publik (KAP) Untuk Audit LPEI Tahun 2026 dan Audit Program Kem [efc51b59].txt",
+  "saved_at": "2026-09-29T12:28:50",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/BS0514PDU072026_Pengumuman%20Seleksi%20Ulang%20KAP.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-renovasi-kantor-wilayah-i-semarang": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Renovasi Kantor Wilayah I Semarang [b1e81e08].txt",
+  "saved_at": "2026-09-29T12:28:51",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Renov%20Semarang.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/indonesia-eximbank-dukung-kembali-ekspor-gerbong-kereta-barang-ke-selandia-baru-perkuat-daya-saing-industri-strategis-nasional": {
+  "file": "LPEI\\Informasi Publik\\Indonesia Eximbank Dukung Kembali Ekspor Gerbong Kereta Barang ke Selandia Baru, Perkuat Daya Saing Industri S [ae5898b3].txt",
+  "saved_at": "2026-09-29T12:28:52"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-peremajaan-storage-tiering": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Peremajaan Storage Tiering [f7459edb].txt",
+  "saved_at": "2026-09-29T12:28:53",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Iklan%20Lelang%20Umum%20Storage%20Tiering.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-peremajaan-perangkat-waf-peremajaan-perangkat-switch": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Peremajaan Perangkat WAF & Peremajaan Perangkat Switch [c82caf4b].txt",
+  "saved_at": "2026-09-29T12:28:54",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Lelang%20Umum%20WAF.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-infrastruktur-new-gl-system": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Infrastruktur New GL System [330a5fec].txt",
+  "saved_at": "2026-09-29T12:28:55"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/pengadaan-implementasi-database-archiving": {
+  "file": "LPEI\\Informasi Publik\\Pengadaan Implementasi Database Archiving [e383b3a8].txt",
+  "saved_at": "2026-09-29T12:28:56",
+  "attachments": [
+   [
+    "Link Dokumen",
+    "https://www.indonesiaeximbank.go.id/lib/files/Iklan%20Lelang%20DB%20Archive.pdf"
+   ]
+  ]
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/sinergi-kemenkeu-satu-perkuat-ekspor-bangka-belitung-melalui-48-desa-devisa": {
+  "file": "LPEI\\Informasi Publik\\Sinergi Kemenkeu Satu Perkuat Ekspor Bangka Belitung melalui 48 Desa Devisa [7865089a].txt",
+  "saved_at": "2026-09-29T12:28:57"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/17-tahun-indonesia-eximbank-memperkuat-peran-sebagai-policy-bank-pendukung-ekspor-nasional": {
+  "file": "LPEI\\Informasi Publik\\17 Tahun Indonesia Eximbank Memperkuat Peran sebagai Policy Bank Pendukung Ekspor Nasional [818cbda6].txt",
+  "saved_at": "2026-09-29T12:28:58"
+ },
+ "https://www.indonesiaeximbank.go.id/public-information/sinergi-smv-kementerian-keuangan-dorong-kemiri-ntb-menembus-pasar-global": {
+  "file": "LPEI\\Informasi Publik\\Sinergi SMV Kementerian Keuangan Dorong Kemiri NTB Menembus Pasar Global [70d02704].txt",
+  "saved_at": "2026-09-29T12:28:59"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Iklan%20Lelang%20Umum%20New%20General%20Leader%20(GL).pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Iklan Lelang Umum New General Leader (GL) [299b3dc9].pdf",
+  "saved_at": "2026-09-29T12:28:59"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20lelang.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Pengumuman lelang [7bb3bcbd].pdf",
+  "saved_at": "2026-09-29T12:29:00"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Lelang%20Umum%20Ulang.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Pengumuman Lelang Umum Ulang [8319dfb4].pdf",
+  "saved_at": "2026-09-29T12:29:01"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/09.%20Pengumuman%20Lelang%20Ulang.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\09. Pengumuman Lelang Ulang [ba328bf2].pdf",
+  "saved_at": "2026-09-29T12:29:02"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Lelang%20Umum%20Pengadaan%20Renewal%20Lisensi%20Microsoft%20365%20Tahun%202026%20-%202027.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Pengumuman Lelang Umum Pengadaan Renewal Lisensi Microsoft 365 Tahun 2026 - 2027 [d1388477].pdf",
+  "saved_at": "2026-09-29T12:29:03"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Pengadaan%20Jasa%20Konsultan%20Kantor%20Akuntan%20Publik%20(KAP).pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Pengadaan Jasa Konsultan Kantor Akuntan Publik (KAP) [2bd3f5a1].pdf",
+  "saved_at": "2026-09-29T12:29:04"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/BS0514PDU072026_Pengumuman%20Seleksi%20Ulang%20KAP.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\BS0514PDU072026_Pengumuman Seleksi Ulang KAP [afe05d2c].pdf",
+  "saved_at": "2026-09-29T12:29:05"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Renov%20Semarang.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Pengumuman Renov Semarang [05b99575].pdf",
+  "saved_at": "2026-09-29T12:29:06"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Iklan%20Lelang%20Umum%20Storage%20Tiering.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Iklan Lelang Umum Storage Tiering [c0be6c6c].pdf",
+  "saved_at": "2026-09-29T12:29:07"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Pengumuman%20Lelang%20Umum%20WAF.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Pengumuman Lelang Umum WAF [429b1f5a].pdf",
+  "saved_at": "2026-09-29T12:29:08"
+ },
+ "https://www.indonesiaeximbank.go.id/lib/files/Iklan%20Lelang%20DB%20Archive.pdf": {
+  "file": "LPEI\\Informasi Publik\\Lampiran\\Iklan Lelang DB Archive [b4fc8fad].pdf",
+  "saved_at": "2026-09-29T12:29:09"
+ }
+}
