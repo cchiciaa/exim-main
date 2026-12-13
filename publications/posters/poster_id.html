@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Poster A1 (ID) — Building Your Own Local AI · Studi kasus ekspor-impor</title>
+<style>
+/* ==========================================================================
+   Poster A1 potret (594 × 841 mm) — Asisten Ekspor Impor, studi kasus
+   Bea Cukai dan Kementerian Keuangan
+   --------------------------------------------------------------------------
+   Memakai sistem warna yang sama dengan landing page produk (navy Bea Cukai
+   dan emas lambangnya di atas ramp netral) agar poster dan aplikasinya
+   terbaca sebagai satu hal. Tanpa web font: seluruhnya memakai huruf sistem,
+   sehingga hasil cetak identik di komputer mana pun.
+
+   Render:  python render_poster.py id   → poster_id.pdf (A1, siap cetak)
+   ========================================================================== */
+
+:root {
+  --navy:        #01347c;
+  --navy-strong: #02275d;
+  --navy-text:   #01347c;
+  --navy-wash:   #e6edf7;
+  --navy-line:   #c5d5ec;
+  --gold:        #f3c01a;
+  --gold-text:   #7a5a00;
+  --gold-wash:   #fdf4d6;
+  --gold-line:   #f0dc93;
+
+  --page:  #ffffff;
+  --panel: #ffffff;
+  --sunken:#f6f5f2;
+  --line:  #e7e5e1;
+  --line-strong: #cfccc6;
+
+  --ink:   #1d1d1f;
+  --ink-2: #4a4a4f;
+  --ink-3: #77777d;
+
+  --dark:      #02275d;
+  --dark-deep: #011d45;
+  --dark-ink:  #f2f2f0;
+  --dark-ink-2: #b3c3d6;
+
+  --sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Inter, Arial, sans-serif;
+  --display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Inter, Arial, sans-serif;
+  --mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+}
+
+@page { size: 594mm 841mm; margin: 0; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 594mm;
+  height: 841mm;
+}
+
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--page);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------------------------------------------------------- header */
+
+.masthead {
+  background: linear-gradient(135deg, #0b4a9a 0%, var(--dark) 55%, var(--dark-deep) 100%);
+  color: var(--dark-ink);
+  padding: 20mm 30mm 16mm;
+  border-bottom: 3mm solid var(--gold);
+  position: relative;
+  overflow: hidden;
+}
+
+/* sapuan emas samar di sudut kanan atas, memberi kedalaman pada band gelap */
+.masthead::after {
+  content: "";
+  position: absolute;
+  top: -70mm; right: -60mm;
+  width: 240mm; height: 240mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(243,192,26,0.16) 0%, rgba(243,192,26,0) 68%);
+  z-index: 0;
+}
+
+/* logo resmi berwarna gelap, jadi diberi alas putih agar terbaca di band gelap */
+.brand {
+  position: absolute;
+  top: 20mm;
+  right: 30mm;
+  z-index: 2;
+  background: #fff;
+  border-radius: 3mm;
+  padding: 5mm 6mm;
+  line-height: 0;
+}
+.brand img { display: block; width: 95mm; height: auto; }
+
+.kicker {
+  font-size: 7.2mm;
+  font-weight: 600;
+  letter-spacing: 0.30mm;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 7mm;
+}
+
+.masthead h1 {
+  font-family: var(--display);
+  font-size: 30mm;
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.55mm;
+  margin-bottom: 6mm;
+}
+
+.masthead .tagline {
+  font-family: var(--display);
+  font-size: 11.6mm;
+  line-height: 1.22;
+  font-weight: 600;
+  letter-spacing: -0.14mm;
+  color: var(--gold);
+  margin-bottom: 6mm;
+  max-width: 440mm;
+}
+
+.masthead p {
+  font-size: 9.6mm;
+  line-height: 1.34;
+  font-weight: 400;
+  color: var(--dark-ink-2);
+  max-width: 440mm;
+}
+.masthead p b { color: var(--dark-ink); font-weight: 600; }
+
+/* ------------------------------------------------------------------ body */
+
+.sheet {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 300mm 1fr;
+  gap: 20mm;
+  padding: 14mm 30mm 12mm;
+  min-height: 0;
+}
+
+.col { display: flex; flex-direction: column; }
+
+h2 {
+  font-family: var(--display);
+  font-size: 12.4mm;
+  font-weight: 700;
+  letter-spacing: -0.18mm;
+  color: var(--ink);
+  margin-bottom: 3mm;
+}
+h2 + .underline {
+  width: 26mm; height: 1.5mm;
+  background: var(--gold);
+  border-radius: 1mm;
+  margin-bottom: 6mm;
+}
+
+.block + .block { margin-top: 5.5mm; }
+
+/* ------------------------------------------------------------- daftar */
+
+.points { list-style: none; display: grid; gap: 4.6mm; }
+
+.points li {
+  display: grid;
+  grid-template-columns: 9mm 1fr;
+  align-items: start;
+  font-size: 8.2mm;
+  line-height: 1.42;
+  color: var(--ink-2);
+}
+.points li b { color: var(--ink); font-weight: 600; }
+
+.points .mark {
+  font-size: 8.2mm;
+  line-height: 1.42;
+  font-weight: 700;
+  color: var(--navy);
+}
+.points.checks .mark { color: var(--navy-text); }
+
+/* -------------------------------------------------------------- langkah */
+
+.steps { display: grid; gap: 0; }
+
+.step {
+  display: grid;
+  grid-template-columns: 14mm 1fr;
+  gap: 6mm;
+  align-items: start;
+  padding: 6.5mm 7mm;
+  background: var(--panel);
+  border: 0.5mm solid var(--line);
+  border-radius: 4mm;
+  font-size: 8.2mm;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.step b { color: var(--ink); font-weight: 600; }
+
+.step .num {
+  width: 14mm; height: 14mm;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--navy-wash);
+  color: var(--navy-text);
+  font-size: 7.6mm;
+  font-weight: 700;
+}
+
+/* langkah terakhir — hasil yang dilihat pengguna */
+.step.final {
+  background: var(--gold-wash);
+  border-color: var(--gold-line);
+}
+.step.final .num { background: var(--gold); color: var(--navy-strong); }
+
+.connector {
+  width: 0.7mm;
+  height: 5mm;
+  background: var(--line-strong);
+  margin-left: 13.5mm;
+}
+
+/* ------------------------------------------------- contoh hasil jawaban */
+
+.demo {
+  background: var(--panel);
+  border: 0.5mm solid var(--line);
+  border-radius: 5mm;
+  overflow: hidden;
+}
+
+.demo-q {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  padding: 5.2mm 6mm;
+  background: var(--sunken);
+  border-bottom: 0.5mm solid var(--line);
+  font-size: 7.9mm;
+  font-weight: 600;
+  color: var(--ink);
+}
+.demo-q .dot {
+  flex: none;
+  width: 4.6mm; height: 4.6mm;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.demo-a {
+  padding: 5.6mm 6mm 5mm;
+  font-size: 7.5mm;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.demo-a .cite {
+  display: inline-block;
+  min-width: 5.6mm;
+  padding: 0.4mm 1.4mm;
+  margin-left: 0.6mm;
+  border-radius: 1.4mm;
+  background: var(--navy-wash);
+  color: var(--navy-text);
+  font-size: 5.6mm;
+  font-weight: 700;
+  text-align: center;
+  vertical-align: 1.6mm;
+}
+/* nomor sitasi tidak boleh terpisah sendirian ke baris berikutnya */
+.demo-a .keep { white-space: nowrap; }
+
+.demo-sources {
+  padding: 0 6mm 5.6mm;
+  display: grid;
+  gap: 2.8mm;
+}
+.demo-source {
+  display: grid;
+  grid-template-columns: 7mm 1fr;
+  gap: 4mm;
+  align-items: start;
+  padding: 4.6mm 5mm;
+  background: var(--navy-wash);
+  border: 0.4mm solid var(--navy-line);
+  border-radius: 3mm;
+  font-size: 6.4mm;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+.demo-source .n {
+  font-weight: 700;
+  color: var(--navy-text);
+}
+.demo-source b { color: var(--ink); font-weight: 600; }
+
+.demo-caption {
+  margin-top: 3mm;
+  font-size: 6.2mm;
+  color: var(--ink-3);
+}
+
+/* ------------------------------------------------------------------ CTA */
+
+.cta {
+  background: var(--dark);
+  border-radius: 7mm;
+  padding: 8mm 11mm 7mm;
+  text-align: center;
+  color: var(--dark-ink);
+}
+
+.cta-kicker {
+  font-size: 7.4mm;
+  font-weight: 700;
+  letter-spacing: 0.6mm;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 6mm;
+}
+
+.qr-frame {
+  background: #fff;
+  border-radius: 4mm;
+  padding: 4.4mm;
+  width: 70mm;
+  margin: 0 auto 6mm;
+}
+.qr-frame img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+
+.cta-url {
+  font-family: var(--display);
+  font-size: 10.4mm;
+  font-weight: 700;
+  letter-spacing: -0.12mm;
+  color: #fff;
+  margin-bottom: 3mm;
+  word-break: break-word;
+}
+.cta-hint { font-size: 6.6mm; color: var(--dark-ink-2); }
+
+.cta hr {
+  border: 0;
+  border-top: 0.4mm solid rgba(255,255,255,0.18);
+  margin: 7mm 0;
+}
+
+.creds { display: grid; gap: 4.5mm; text-align: left; }
+.cred-row {
+  display: grid;
+  grid-template-columns: 52mm 1fr;
+  align-items: center;
+  gap: 5mm;
+}
+.cred-row span { font-size: 6.8mm; color: var(--dark-ink-2); }
+.cred-row code {
+  font-family: var(--mono);
+  font-size: 9mm;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(255,255,255,0.10);
+  border: 0.4mm solid rgba(255,255,255,0.22);
+  border-radius: 2.6mm;
+  padding: 2.4mm 5mm;
+  text-align: center;
+}
+
+.cta-note {
+  margin-top: 6mm;
+  font-size: 6.2mm;
+  line-height: 1.4;
+  color: var(--dark-ink-2);
+}
+
+/* --------------------------------------------------------- pertanyaan */
+
+.asks { display: grid; gap: 5mm; }
+
+.ask {
+  background: var(--panel);
+  border: 0.5mm solid var(--line);
+  border-left: 2mm solid var(--gold);
+  border-radius: 3.4mm;
+  padding: 5.6mm 6.5mm;
+  font-size: 7.9mm;
+  line-height: 1.34;
+  color: var(--ink);
+}
+
+.asks-note {
+  margin-top: 5mm;
+  font-size: 6.2mm;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+
+/* ------------------------------------------------------------- angka */
+
+/* ditumpuk vertikal: ketiganya satuan berbeda, bukan satu deret yang
+   bisa dibandingkan berdampingan */
+.stats {
+  display: grid;
+  gap: 4mm;
+}
+
+.stat {
+  display: grid;
+  grid-template-columns: 70mm 1fr;
+  align-items: center;
+  gap: 6mm;
+  background: var(--sunken);
+  border: 0.5mm solid var(--line);
+  border-radius: 4mm;
+  padding: 3.4mm 7mm;
+}
+.stat .value {
+  font-family: var(--display);
+  font-size: 15mm;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.3mm;
+  color: var(--navy-text);
+}
+.stat .label {
+  font-size: 7.2mm;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+
+/* ---------------------------------------------------- teknologi (RAG) */
+
+.tech-lead {
+  font-size: 7.9mm;
+  line-height: 1.38;
+  color: var(--ink-2);
+  margin-bottom: 4mm;
+}
+.tech-lead b { color: var(--ink); font-weight: 600; }
+
+.tech-opts { display: grid; gap: 3mm; }
+
+.tech-opt {
+  background: var(--panel);
+  border: 0.5mm solid var(--line);
+  border-radius: 3mm;
+  padding: 3.8mm 5mm;
+  font-size: 7.2mm;
+  line-height: 1.34;
+  color: var(--ink-2);
+}
+.tech-opt b {
+  font-weight: 700;
+  color: var(--navy-text);
+}
+
+/* ------------------------------------------------------------- format */
+
+.chips { display: flex; flex-wrap: wrap; gap: 3.4mm; }
+
+.chip {
+  padding: 3.2mm 5.4mm;
+  background: var(--panel);
+  border: 0.5mm solid var(--line-strong);
+  border-radius: 20mm;
+  font-size: 6.8mm;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+/* bagian situs sumber dibedakan warnanya dari daftar format file */
+.chip.ext {
+  border-color: var(--gold);
+  background: var(--gold-wash);
+  color: var(--gold-text);
+}
+
+.chips-sub {
+  margin: 4.4mm 0 3.6mm;
+  font-size: 6.6mm;
+  line-height: 1.34;
+  color: var(--ink-2);
+}
+.chips-sub b { color: var(--ink); font-weight: 600; }
+
+/* ------------------------------------------------- spesifikasi & harga */
+
+.spec-line {
+  margin-top: 5mm;
+  padding: 5mm 6mm;
+  background: var(--gold-wash);
+  border: 0.5mm solid var(--gold-line);
+  border-radius: 3mm;
+  font-size: 7.6mm;
+  line-height: 1.38;
+  color: var(--ink-2);
+}
+.spec-line b { color: var(--gold-text); font-weight: 700; }
+
+/* ---------------------------------------------------------------- kaki */
+
+.footer {
+  background: var(--dark-deep);
+  color: var(--dark-ink-2);
+  padding: 8mm 30mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20mm;
+  font-size: 6.4mm;
+}
+.footer b { color: var(--dark-ink); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="brand"><img src="pradita-logo.png" alt="Logo Universitas Pradita"></div>
+  <div class="kicker">Fakultas Sains dan Teknologi &middot; Universitas Pradita</div>
+  <h1>Building Your Own Local AI</h1>
+  <p class="tagline">Empower your organization's document search with AI</p>
+  <p>Studi kasus independen atas informasi publik ekspor-impor
+     <b>Indonesia</b> dan <b>Vietnam</b>, dari Bea Cukai, Kemenkeu, Kemendag,
+     dan BPOM hingga Công báo Vietnam. Tanyakan apa saja dengan bahasa
+     sehari-hari; setiap jawaban menyebutkan <b>peraturan atau halaman
+     sumbernya</b>.</p>
+</header>
+
+<main class="sheet">
+
+  <!-- ============================ kolom kiri ============================ -->
+  <div class="col">
+
+    <section class="block">
+      <h2>Masalahnya</h2><div class="underline"></div>
+      <ul class="points">
+        <li><span class="mark">—</span>
+          <span>Aturan ekspor-impor tersebar di <b>ribuan dokumen</b> pada
+          <b>18 kementerian dan lembaga</b>.</span></li>
+        <li><span class="mark">—</span>
+          <span>Setiap barang punya <b>jalurnya sendiri</b>, aturan berubah
+          tanpa pemberitahuan, dan negara mitra menerbitkan aturannya
+          <b>dalam bahasa lain</b>.</span></li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2>Cara kerjanya</h2><div class="underline"></div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>Pilih <b>negara</b> yang aturannya ditanyakan, lalu ketik
+               pertanyaan dalam <b>bahasa Indonesia, Inggris, atau Vietnam</b>.</div>
+        </div>
+        <div class="connector"></div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>Sistem menelusuri <b>lebih dari 5.200 dokumen</b> resmi Indonesia
+               dan Vietnam, lalu merangkum yang paling relevan.</div>
+        </div>
+        <div class="connector"></div>
+        <div class="step final">
+          <div class="num">3</div>
+          <div>Sistem menampilkan <b>kartu bukti</b>: peraturan atau
+               halamannya, kutipan teksnya, dan tautan ke halaman asli di situs
+               resmi.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Seperti ini hasilnya</h2><div class="underline"></div>
+      <div class="demo">
+        <div class="demo-q"><span class="dot"></span>Apa itu impor untuk dipakai dan dokumen apa yang diperlukan?</div>
+        <div class="demo-a">
+          Impor untuk dipakai adalah impor dengan tujuan untuk dipakai atau
+          dimiliki/dikuasai oleh orang yang berdomisili di Indonesia, diatur
+          dalam <b>PMK-190/PMK.04/2022</b> dan <span class="keep"><b>PER-02/BC/2023</b><span class="cite">1</span>.</span>
+          Barangnya dikeluarkan dengan <b>PIB</b> untuk setiap dokumen kontrak
+          pengangkutan, dan importir menghitung sendiri bea masuk, cukai,
+          dan/atau PDRI yang <span class="keep">terutang<span class="cite">2</span>.</span>
+        </div>
+        <div class="demo-sources">
+          <div class="demo-source"><span class="n">1</span>
+            <span><b>FAQ Impor Untuk Dipakai</b> — FAQ · beacukai.go.id</span></div>
+          <div class="demo-source"><span class="n">2</span>
+            <span><b>Impor Untuk Dipakai</b> — Impor · beacukai.go.id</span></div>
+        </div>
+      </div>
+      <p class="demo-caption">Contoh jawaban. Setiap kartu bukti menaut ke
+         halaman aslinya di beacukai.go.id.</p>
+    </section>
+
+    <section class="block">
+      <h2>Mengapa jawabannya bisa dipercaya</h2><div class="underline"></div>
+      <ul class="points checks">
+        <li><span class="mark">&#10003;</span>
+          <span><b>Bisa langsung dicek.</b> Tiap kalimat ada nomor sumbernya,
+          dan halaman aslinya bisa dibuka saat itu juga.</span></li>
+        <li><span class="mark">&#10003;</span>
+          <span><b>Tidak mengarang.</b> Jawaban disusun hanya dari dokumen yang
+          terindeks. Kalau tidak ada, sistem menjawab tidak ditemukan.</span></li>
+        <li><span class="mark">&#10003;</span>
+          <span><b>Salinan bertanggal.</b> Setiap halaman disimpan bersama
+          alamat aslinya dan tanggal pengambilannya.</span></li>
+        <li><span class="mark">&#10003;</span>
+          <span><b>Data tetap di kantor.</b> Semua proses berjalan di komputer
+          Anda sendiri.</span></li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2>Teknologi di baliknya</h2><div class="underline"></div>
+      <p class="tech-lead">Sistem ini memakai <b>RAG</b> —
+         <i>Retrieval-Augmented Generation</i>: AI hanya boleh menjawab dari
+         dokumen yang ditemukan. Model AI-nya bisa diganti:</p>
+      <div class="tech-opts">
+        <div class="tech-opt"><b>Lokal</b> — Qwen3 8B di komputer sendiri;
+          pertanyaan dan dokumen tidak keluar kantor.</div>
+        <div class="tech-opt"><b>Publik</b> — ChatGPT, Gemini, atau Claude,
+          bila ingin jawaban yang lebih tajam.</div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============================ kolom kanan =========================== -->
+  <div class="col">
+
+    <section class="cta">
+      <div class="cta-kicker">Coba sekarang</div>
+      <div class="qr-frame"><img src="qr_code.png" alt="Kode QR menuju exim.ayolearn.stream"></div>
+      <div class="cta-url">https://exim.ayolearn.stream</div>
+      <div class="cta-hint">Pindai QR, atau ketik alamat di atas</div>
+      <hr>
+      <div class="creds">
+        <div class="cred-row"><span>Nama pengguna</span><code>guest</code></div>
+        <div class="cred-row"><span>Kata sandi</span><code>i am guest</code></div>
+      </div>
+      <div class="cta-note">Akun tamu boleh bertanya dan mengunduh dokumen yang disitasi.</div>
+    </section>
+
+    <section class="block">
+      <h2>Contoh pertanyaan</h2><div class="underline"></div>
+      <div class="asks">
+        <div class="ask">Apa saja fasilitas KITE bagi eksportir?</div>
+        <div class="ask">Apa aturan bea keluar minyak sawit mentah (CPO)?</div>
+        <div class="ask">Peraturan apa yang menetapkan tarif bea masuk dalam ASEAN Trade in Goods Agreement?</div>
+      </div>
+      <p class="asks-note">Ketiganya sudah menemukan sumbernya di dokumen yang terindeks.</p>
+    </section>
+
+    <section class="block">
+      <h2>Angka Kunci</h2><div class="underline"></div>
+      <div class="stats">
+        <div class="stat">
+          <div class="value">5.200+</div>
+          <div class="label">Dokumen terindeks, Indonesia dan Vietnam</div>
+        </div>
+        <div class="stat">
+          <div class="value">177 ribu</div>
+          <div class="label">Potongan teks yang bisa dicari</div>
+        </div>
+        <div class="stat">
+          <div class="value">3</div>
+          <div class="label">Bahasa: Indonesia, Inggris, Vietnam</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Yang bisa dibaca</h2><div class="underline"></div>
+      <div class="chips">
+        <span class="chip">PDF</span>
+        <span class="chip">Word</span>
+        <span class="chip">Excel</span>
+        <span class="chip">PowerPoint</span>
+        <span class="chip">Halaman web</span>
+        <span class="chip">CSV</span>
+        <span class="chip">Teks</span>
+        <span class="chip">Gambar &amp; pindaian (OCR)</span>
+      </div>
+      <p class="chips-sub">Demo ini mengindeks konten publik dari situs resmi
+         <b>Indonesia</b> dan <b>Vietnam</b>:</p>
+      <div class="chips">
+        <span class="chip ext">Prosedur</span>
+        <span class="chip ext">FAQ</span>
+        <span class="chip ext">Tarif &amp; kurs</span>
+        <span class="chip ext">PMK</span>
+        <span class="chip ext">SKA</span>
+        <span class="chip ext">Impor pangan &amp; obat (BPOM)</span>
+        <span class="chip ext">Công báo Vietnam</span>
+      </div>
+      <p class="spec-line"><b>Spesifikasi:</b> Intel Core i7, VGA 8 GB, RAM
+         32 GB, penyimpanan 10 GB &mdash; <b>± Rp 20 juta</b> per unit.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div><b>Fakultas Sains dan Teknologi</b> &middot; Universitas Pradita &middot; alfa.ryano@pradita.ac.id</div>
+  <div>Studi kasus independen &middot; bukan layanan resmi instansi pemerintah mana pun</div>
+</footer>
+
+</body>
+</html>
