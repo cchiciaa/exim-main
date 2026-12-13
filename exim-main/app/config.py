@@ -345,6 +345,20 @@ class Settings:
         self.fusion_constant: int = reader.integer("RRF_K", 60)
         #: Hard ceiling on context characters, protecting the model's window.
         self.maximum_context_characters: int = reader.integer("MAX_CONTEXT_CHARS", 14000)
+        #: Vector search algorithm: "numpy" (exact brute-force baseline),
+        #: "faiss_flat" (exact SIMD), "faiss_hnsw" (ANN graph), or "faiss_ivf".
+        self.vector_index_backend: str = reader.text(
+            "VECTOR_INDEX_BACKEND", "faiss_hnsw"
+        ).lower()
+        self.faiss_hnsw_m: int = max(4, reader.integer("FAISS_HNSW_M", 32))
+        self.faiss_hnsw_ef_construction: int = max(
+            8, reader.integer("FAISS_HNSW_EF_CONSTRUCTION", 64)
+        )
+        self.faiss_hnsw_ef_search: int = max(
+            8, reader.integer("FAISS_HNSW_EF_SEARCH", 160)
+        )
+        self.faiss_ivf_nlist: int = max(1, reader.integer("FAISS_IVF_NLIST", 256))
+        self.faiss_ivf_nprobe: int = max(1, reader.integer("FAISS_IVF_NPROBE", 16))
 
         # --- Conversations --------------------------------------------------
         #: Prior turns replayed to the model so follow-up questions make sense.
