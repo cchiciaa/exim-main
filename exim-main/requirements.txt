@@ -13,6 +13,7 @@ uvicorn[standard]>=0.32
 # --- Retrieval models ------------------------------------------------------
 sentence-transformers>=3.3        # BGE-M3 embeddings + BGE reranker
 numpy>=1.26                       # vector index
+faiss-cpu>=1.9                    # ANN vector indexing (HNSW / IVF)
 openvino>=2026.4                  # int8 reranker on CPU (RERANK_BACKEND=openvino)
 # NNCF, which builds the int8 model once, is deliberately not listed: it needs
 # an older NumPy than the app. `python main.py convert-reranker` installs it in
