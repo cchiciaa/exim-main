@@ -22,10 +22,16 @@ import logging
 import re
 import sqlite3
 import threading
+import time
 from datetime import datetime
 from pathlib import Path
 
 import numpy as np
+
+try:
+    import faiss  # type: ignore[import-untyped]
+except ImportError:  # pragma: no cover - optional fallback to numpy
+    faiss = None
 
 from .config import SETTINGS, Settings
 from .documents import RetrievedPassage, SourceDocument, TextChunk
@@ -564,13 +570,19 @@ class DocumentCatalogue:
 class VectorIndex:
     """In-memory matrix of normalised chunk embeddings, persisted as an ``.npz``.
 
-    Because every stored vector is unit length, cosine similarity reduces to a
-    dot product, so a search is one matrix-vector multiply over the whole index.
-    At a few tens of thousands of chunks that costs single-digit milliseconds
-    and, unlike an approximate index, never misses a relevant passage.
+    Supports both exact NumPy dot-product search (``numpy`` baseline) and
+    FAISS-accelerated exact/ANN indexes (``faiss_flat``, ``faiss_hnsw``,
+    ``faiss_ivf``) selected via ``VECTOR_INDEX_BACKEND``.
     """
 
-    def __init__(self, settings: Settings, guard: SourceTreeGuard) -> None:
+    SUPPORTED_BACKENDS = ("numpy", "faiss_flat", "faiss_hnsw", "faiss_ivf")
+
+    def __init__(
+        self,
+        settings: Settings,
+        guard: SourceTreeGuard,
+        backend: str | None = None,
+    ) -> None:
         """Load the persisted vectors, or start with an empty index."""
         self._settings = settings
         self._archive_path: Path = guard.assert_writable(settings.vector_store_path)
@@ -581,7 +593,81 @@ class VectorIndex:
         self._vectors: np.ndarray = np.zeros(
             (0, settings.embedding_dimensions), dtype=np.float32
         )
+        self._requested_backend = (
+            backend or getattr(settings, "vector_index_backend", "numpy")
+        ).lower()
+        self._faiss_index = None
+        self._last_build_seconds: float = 0.0
         self.load()
+
+    @property
+    def backend(self) -> str:
+        """Active vector search backend name."""
+        if self._requested_backend != "numpy" and faiss is None:
+            return "numpy"
+        if self._requested_backend in self.SUPPORTED_BACKENDS:
+            return self._requested_backend
+        return "numpy"
+
+    @property
+    def last_build_seconds(self) -> float:
+        """Time spent building the current FAISS index in seconds."""
+        return self._last_build_seconds
+
+    def rebuild_index(self, backend: str | None = None) -> float:
+        """Rebuild the acceleration index (e.g. FAISS HNSW/IVF) from stored vectors."""
+        with self._access_lock:
+            if backend is not None:
+                self._requested_backend = backend.lower()
+            started = time.perf_counter()
+            self._faiss_index = self._build_faiss_index()
+            self._last_build_seconds = time.perf_counter() - started
+            return self._last_build_seconds
+
+    def _build_faiss_index(self):
+        """Construct the configured FAISS index over ``self._vectors``."""
+        active_backend = self.backend
+        if active_backend == "numpy" or faiss is None or self.size == 0:
+            return None
+
+        vectors = np.ascontiguousarray(self._vectors, dtype=np.float32)
+        dimensions = int(vectors.shape[1])
+
+        if active_backend == "faiss_flat":
+            index = faiss.IndexFlatIP(dimensions)
+            index.add(vectors)
+            return index
+
+        if active_backend == "faiss_hnsw":
+            hnsw_m = getattr(self._settings, "faiss_hnsw_m", 32)
+            ef_construction = getattr(self._settings, "faiss_hnsw_ef_construction", 64)
+            ef_search = getattr(self._settings, "faiss_hnsw_ef_search", 160)
+            index = faiss.IndexHNSWFlat(dimensions, hnsw_m, faiss.METRIC_INNER_PRODUCT)
+            index.hnsw.efConstruction = ef_construction
+            index.hnsw.efSearch = ef_search
+            index.add(vectors)
+            return index
+
+        if active_backend == "faiss_ivf":
+            count = vectors.shape[0]
+            if count < 4:
+                index = faiss.IndexFlatIP(dimensions)
+                index.add(vectors)
+                return index
+            configured_nlist = getattr(self._settings, "faiss_ivf_nlist", 256)
+            effective_nlist = max(1, min(configured_nlist, count // 4))
+            quantizer = faiss.IndexFlatIP(dimensions)
+            index = faiss.IndexIVFFlat(
+                quantizer, dimensions, effective_nlist, faiss.METRIC_INNER_PRODUCT
+            )
+            index.train(vectors)
+            index.add(vectors)
+            index.nprobe = min(
+                getattr(self._settings, "faiss_ivf_nprobe", 16), effective_nlist
+            )
+            return index
+
+        return None
 
     @property
     def size(self) -> int:
@@ -607,11 +693,19 @@ class VectorIndex:
                 self._chunk_ids = archive["chunk_ids"].astype(np.int64)
                 self._vectors = archive["vectors"].astype(np.float32)
             self._has_unsaved_changes = False
-            LOGGER.info("Memuat %d vektor dari %s", self.size, self._archive_path)
+            self.rebuild_index()
+            LOGGER.info(
+                "Memuat %d vektor dari %s (backend=%s, build=%.3fs)",
+                self.size,
+                self._archive_path,
+                self.backend,
+                self._last_build_seconds,
+            )
         except Exception as error:
             LOGGER.warning("Gagal memuat indeks vektor, memulai kosong: %s", error)
             self._chunk_ids = np.zeros((0,), dtype=np.int64)
             self._vectors = np.zeros((0, self._settings.embedding_dimensions), dtype=np.float32)
+            self._faiss_index = None
 
     @property
     def has_unsaved_changes(self) -> bool:
@@ -657,6 +751,7 @@ class VectorIndex:
                 self._chunk_ids = np.concatenate([self._chunk_ids, incoming_ids])
                 self._vectors = np.vstack([self._vectors, incoming_vectors])
             self._has_unsaved_changes = True
+            self.rebuild_index()
 
     def remove(self, chunk_ids: list[int]) -> None:
         """Drop vectors for chunks that were deleted or are being re-indexed."""
@@ -670,6 +765,7 @@ class VectorIndex:
             self._chunk_ids = self._chunk_ids[keep]
             self._vectors = self._vectors[keep]
             self._has_unsaved_changes = True
+            self.rebuild_index()
 
     def clear(self) -> None:
         """Empty the index entirely."""
@@ -678,6 +774,7 @@ class VectorIndex:
                 self._has_unsaved_changes = True
             self._chunk_ids = np.zeros((0,), dtype=np.int64)
             self._vectors = np.zeros((0, self._settings.embedding_dimensions), dtype=np.float32)
+            self._faiss_index = None
 
     def search(
         self, question_vector: np.ndarray, limit: int, allowed_chunk_ids: set[int] | None = None
@@ -693,6 +790,27 @@ class VectorIndex:
         with self._access_lock:
             if self.size == 0:
                 return []
+
+            if self._vectors.shape[1] != question_vector.shape[0]:
+                LOGGER.error(
+                    "Dimensi vektor tidak cocok (indeks %d, kueri %d); jalankan reindex penuh",
+                    self._vectors.shape[1],
+                    question_vector.shape[0],
+                )
+                return []
+
+            if allowed_chunk_ids is None and self._faiss_index is not None:
+                result_count = min(limit, self.size)
+                query = np.ascontiguousarray(
+                    question_vector.reshape(1, -1), dtype=np.float32
+                )
+                scores, positions = self._faiss_index.search(query, result_count)
+                return [
+                    (int(self._chunk_ids[pos]), float(score))
+                    for pos, score in zip(positions[0], scores[0])
+                    if 0 <= pos < self.size
+                ]
+
             candidate_ids = self._chunk_ids
             candidate_vectors = self._vectors
 
@@ -704,14 +822,6 @@ class VectorIndex:
                 candidate_vectors = candidate_vectors[selection]
                 if candidate_ids.size == 0:
                     return []
-
-            if candidate_vectors.shape[1] != question_vector.shape[0]:
-                LOGGER.error(
-                    "Dimensi vektor tidak cocok (indeks %d, kueri %d); jalankan reindex penuh",
-                    candidate_vectors.shape[1],
-                    question_vector.shape[0],
-                )
-                return []
 
             similarities = candidate_vectors @ question_vector.astype(np.float32)
             result_count = min(limit, similarities.shape[0])
