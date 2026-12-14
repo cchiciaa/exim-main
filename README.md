@@ -898,3 +898,29 @@ Contoh konfigurasi lengkap ada di [`.env.example`](.env.example).
 - **Login hanya membedakan dua akun bersama.** Bila `HOST=0.0.0.0`, seluruh
   dokumen terindeks dapat dibaca siapa pun di jaringan yang memegang kata sandi
   `guest`. Tidak ada akun per orang maupun catatan siapa bertanya apa.
+
+---
+
+## Catatan Pengembangan: Indexing Vektor FAISS (ANN)
+
+`VectorIndex` di [`app/storage.py`](app/storage.py) mendukung pemilihan algoritma pencarian vektor melalui variabel lingkungan `VECTOR_INDEX_BACKEND` di `.env` (lihat [`app/config.py`](app/config.py) dan [`.env.example`](.env.example)):
+
+- `numpy` — *exact brute-force dot-product* (baseline awal)
+- `faiss_flat` — FAISS `IndexFlatIP` (*exact SIMD*)
+- `faiss_hnsw` — FAISS `IndexHNSWFlat` (*Approximate Nearest Neighbor* berbasis graf, default)
+- `faiss_ivf` — FAISS `IndexIVFFlat` (*Inverted File Index*)
+
+### Penyiapan Setelah `git pull`
+
+1. Pasang dependensi baru (`faiss-cpu>=1.9`) di environment lokal Anda:
+   ```powershell
+   .venv\Scripts\pip.exe install -r requirements.txt
+   ```
+   *(Bila `faiss-cpu` belum terpasang, `VectorIndex` otomatis kembali ke mode `numpy` tanpa error.)*
+2. Pastikan berkas indeks (`data/index.db` dan `data/vectors.npz`) tersedia di folder `data/`.
+3. Untuk verifikasi dan benchmark ulang:
+   ```powershell
+   .venv\Scripts\python.exe -m unittest tests.test_vector_index_backends -v
+   .venv\Scripts\python.exe -m evaluation.benchmark_vector_index
+   ```
+   Hasil benchmark tersimpan di [`evaluation/benchmark_vector_index_results.json`](evaluation/benchmark_vector_index_results.json).
